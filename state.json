@@ -11,13 +11,14 @@
  "music_rotation": [],
  "next_music_index": 0,
  "posts_this_month": {
-  "month": "2026-11",
-  "count": 7
+  "month": "2026-12",
+  "count": 1,
+  "note": "Nov ended at 7; 005s (2 Dec) is the first December post"
  },
  "vidiq_credits_used": {
   "month": "2026-11",
-  "count": 35,
-  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call"
+  "count": 40,
+  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call; 5 used 30 Nov (channel_analytics by video), balance 115 before that call"
  },
  "videos": [
   {
@@ -149,6 +150,27 @@
     "lament-of-the-ancients-asher-fulero.mp3",
     "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
     "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3",
+    "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
+   ]
+  },
+  {
+   "id": "005s-newton-short",
+   "format": "short",
+   "series": "trailer",
+   "pillar": "bubbles-crashes",
+   "related": "003-south-sea-newton",
+   "voice": "bf_emma",
+   "hook_style": "question",
+   "length_s": 26.7,
+   "slot_pkt": "2026-12-02T02:00",
+   "slot": "B",
+   "metricool_post_id": 446787072,
+   "cloudinary": "ledger-of-empires/005s-newton-short",
+   "thumb": "thumb_1 WHY DID NEWTON BUY AT THE TOP?",
+   "status": "scheduled",
+   "music": [
+    "growth-decay-density-time.mp3",
+    "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
     "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
    ]
   }

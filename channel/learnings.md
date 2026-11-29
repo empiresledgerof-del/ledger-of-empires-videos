@@ -1,5 +1,11 @@
 # Learnings (newest first)
 
+## 2026-11-30 - Mon run
+- vidIQ (YouTube real numbers, 1-29 Nov): 001s 1,092 views (48% viewed); x8yX_LJLr24 330 views, 19 s avg = 70% viewed, 4 likes (by length most likely 002s Rockefeller, 27.1 s); ik5u4ElcqkI 105 views, 14 s = 51% (most likely 003s Carnegie, live 28 Nov, only ~1 day in data); long 001 = 3 views, 002 = 2. 004s and 003 long not in the data yet. Still 0 subscribers.
+- 002s (age-habit hook: "at 16 he tracked every cent") is the first Short to reach 70% average viewed, the strategy's "healthy" line. Its first sentence is a person + concrete action. One video is not a pattern: compare with 004s (paradox) and 005s (question) next.
+- Metricool still shows no YouTube data after 24 Nov (its YouTube sync looks stuck); rely on vidIQ.
+- 005s = first "question" hook (Newton trailer). Dropped the Exchange Alley map shot: a busy map behind word captions is hard to read in a Short.
+
 ## 2026-11-28 - Sat run (week 2 report)
 - vidIQ (YouTube real numbers, 31 Oct-27 Nov): 001s Short 1,092 views (264 engaged, 13 s avg = 48%, 6 likes); 001 long 3 views; a third video (JDiMMcE8Gno, most likely 002 long, live 25 Nov) 2 views. 002s/003s not in the data yet (2-day lag). Still 0 subscribers. Metricool: no new YouTube numbers after 24 Nov.
 - Week 2 vs week 1: ~14 new views in total vs ~1,090 in week 1. Two long videos together have 5 views: long videos get almost no impressions on a 0-subscriber channel. The Shorts-first test is the right call; judge the 4 Shorts of week 3 by "viewed vs swiped" before changing hooks.
