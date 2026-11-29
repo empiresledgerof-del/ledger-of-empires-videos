@@ -1,0 +1,74 @@
+{
+ "id": "005s-newton-short",
+ "format": "short",
+ "series": "trailer",
+ "pillar": "bubbles-crashes",
+ "related_long": "003-south-sea-newton",
+ "title": "Why Did Isaac Newton Buy the Top of a Bubble? 📉",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "hook_style": "question",
+ "scenes": [
+  {
+   "mood": "tension",
+   "hook": "WHY DID NEWTON BUY AT THE TOP?",
+   "say": "Why did Isaac Newton, the greatest genius alive, buy back into a bubble near the top?",
+   "shots": ["r_newton.jpg#pan=in"]
+  },
+  {
+   "mood": "tension",
+   "say": "In April seventeen twenty, he sold his South Sea shares at a big profit.",
+   "shots": ["r_quill.mp4@1", "r_quill.mp4@6"]
+  },
+  {
+   "mood": "tension",
+   "say": "But the price kept climbing, and staying out felt like losing.",
+   "shots": ["r_medley.jpg#pan=up", "r_hourglass.mp4@1"]
+  },
+  {
+   "mood": "tension",
+   "say": "So in June, Newton bought back in, near the peak, and kept buying all summer.",
+   "shots": ["r_newton.jpg#pan=out", "r_candle.mp4@1"]
+  },
+  {
+   "mood": "lament",
+   "say": "In September, it crashed. Shares worth over a thousand pounds fell below two hundred.",
+   "shots": ["r_hogarth.jpg#pan=in", "r_monument.jpg#pan=left"]
+  },
+  {
+   "mood": "reflective",
+   "say": "By one careful estimate, he lost about a third of his fortune. Would you have gone back in?",
+   "shots": ["r_newton_old.jpg#pan=in", "r_hogarth2.png#pan=right"]
+  }
+ ],
+ "thumbs": [
+  {"image": "r_newton.jpg", "lines": ["WHY DID NEWTON", "BUY AT", "THE TOP?"], "accent": 2}
+ ],
+ "tags": [
+  "isaac newton",
+  "south sea bubble",
+  "isaac newton south sea bubble",
+  "1720",
+  "stock market bubble",
+  "financial history",
+  "fomo",
+  "history",
+  "money lessons",
+  "shorts"
+ ],
+ "first_comment": "If you had sold early like Newton and watched the price keep rising, would you have gone back in? 🤔👇",
+ "facts_checked": {
+  "Newton sold nearly all his South Sea shares in April 1720 at a large profit (amount disputed, not given)": "Odlyzko, Notes & Records of the Royal Society (2019) and Physics Today (2020); Smithsonian Magazine (2017)",
+  "price kept rising after his sale; he bought back in mid-June near the peak and kept buying through the summer": "Odlyzko (both papers); Smithsonian (re-entered at higher prices)",
+  "share price passed GBP 1,000 in summer 1720": "National Archives (UK) blog; EBSCO Research Starters; Britannica; Smithsonian",
+  "collapse in September 1720, below GBP 200 by the end of September": "EBSCO; Smithsonian; National Archives; Odlyzko",
+  "loss about GBP 10,000, about a third of a fortune of a little over GBP 30,000 (Odlyzko's estimate, framed as 'one careful estimate'; the GBP 20,000 legend not used)": "Odlyzko (Notes & Records; Physics Today); worth >GBP 30,000 also Britannica context",
+  "Newton 'greatest genius alive' in 1720 is an opinion framing, not a number": "n/a"
+ },
+ "sources": [
+  "Andrew Odlyzko, 'Newton's financial misadventures in the South Sea Bubble', Notes and Records of the Royal Society (2019); Physics Today (July 2020)",
+  "The National Archives (UK) blog: The South Sea Bubble of 1720",
+  "Encyclopaedia Britannica: South Sea Bubble",
+  "Smithsonian Magazine (2017): The market crash that cost Newton a fortune"
+ ]
+}
