@@ -21,22 +21,9 @@
   {
    "mood": "mystery",
    "say": "Thomas Guy had held South Sea shares for years.",
-   "find": [
-    {
-     "q": "Thomas Guy engraving",
-     "kind": "commons"
-    },
-    {
-     "q": "Thomas Guy bookseller",
-     "kind": "commons"
-    },
-    {
-     "q": "Guy's Hospital 1725",
-     "kind": "commons"
-    }
-   ],
    "shots": [
-    "s1_1.jpg"
+    "r_bible.mp4@4",
+    "r_ssh.jpg#pan=right"
    ]
   },
   {
@@ -51,8 +38,8 @@
    "mood": "triumph",
    "say": "For more than two hundred thousand pounds.",
    "shots": [
-    "r_ssh.jpg#pan=in",
-    "r_quill.mp4@2"
+    "r_quill.mp4@2",
+    "r_books.mp4@3"
    ]
   },
   {
@@ -91,8 +78,8 @@
    "image": "r_newton.jpg",
    "lines": [
     "NEWTON LOST.",
-    "HE",
-    "WON."
+    "THE BIBLE",
+    "SELLER WON."
    ],
    "accent": 2
   }
@@ -127,5 +114,6 @@
   "The National Archives (UK) blog: The South Sea Bubble of 1720",
   "Guy's & St Thomas' Foundation: Historical Report (2021)",
   "Andrew Odlyzko, Notes and Records of the Royal Society (2019)"
- ]
+ ],
+ "thumb_choice": 1
 }
