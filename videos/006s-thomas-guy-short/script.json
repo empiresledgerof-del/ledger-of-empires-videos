@@ -13,48 +13,102 @@
    "mood": "tension",
    "hook": "NEWTON LOST. A BIBLE SELLER WON.",
    "say": "Isaac Newton lost a fortune in the South Sea Bubble. A London Bible seller made one.",
-   "shots": ["r_newton.jpg#pan=in", "r_bible.mp4@1"]
+   "shots": [
+    "r_newton.jpg#pan=in",
+    "r_bible.mp4@1"
+   ]
   },
   {
    "mood": "mystery",
    "say": "Thomas Guy had held South Sea shares for years.",
-   "find": [{"q": "Thomas Guy", "kind": "commons"}, {"q": "Thomas Guy 1724", "kind": "commons"}, {"q": "Thomas Guy statue", "kind": "commons"}]
+   "find": [
+    {
+     "q": "Thomas Guy engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "Thomas Guy bookseller",
+     "kind": "commons"
+    },
+    {
+     "q": "Guy's Hospital 1725",
+     "kind": "commons"
+    }
+   ],
+   "shots": [
+    "s1_1.jpg"
+   ]
   },
   {
    "mood": "tension",
    "say": "In spring seventeen twenty, while London went mad, he sold.",
-   "shots": ["r_hogarth.jpg#pan=left", "r_hourglass.mp4@1"]
+   "shots": [
+    "r_hogarth.jpg#pan=left",
+    "r_hourglass.mp4@1"
+   ]
   },
   {
    "mood": "triumph",
    "say": "For more than two hundred thousand pounds.",
-   "shots": ["r_ssh.jpg#pan=in", "r_quill.mp4@2"]
+   "shots": [
+    "r_ssh.jpg#pan=in",
+    "r_quill.mp4@2"
+   ]
   },
   {
    "mood": "tension",
    "say": "Newton sold too, then bought back in. Guy stayed out.",
-   "shots": ["r_newton.jpg#pan=out", "r_candles.mp4@1"]
+   "shots": [
+    "r_newton.jpg#pan=out",
+    "r_candles.mp4@1"
+   ]
   },
   {
    "mood": "lament",
    "say": "That autumn, the bubble burst.",
-   "shots": ["r_medley.jpg#pan=up"]
+   "shots": [
+    "r_medley.jpg#pan=up"
+   ]
   },
   {
    "mood": "reflective",
    "say": "Guy used the money to found a hospital. Guy's Hospital in London still carries his name.",
-   "shots": ["r_hospital.jpg#pan=in", "r_books.mp4@1"]
+   "shots": [
+    "r_hospital.jpg#pan=in",
+    "r_books.mp4@1"
+   ]
   },
   {
    "mood": "reflective",
    "say": "Would you have sold while everyone else was buying?",
-   "shots": ["r_hospital.jpg#pan=right"]
+   "shots": [
+    "r_hospital.jpg#pan=right"
+   ]
   }
  ],
  "thumbs": [
-  {"image": "r_newton.jpg", "lines": ["NEWTON LOST.", "HE", "WON."], "accent": 2}
+  {
+   "image": "r_newton.jpg",
+   "lines": [
+    "NEWTON LOST.",
+    "HE",
+    "WON."
+   ],
+   "accent": 2
+  }
  ],
- "tags": ["south sea bubble", "thomas guy", "guys hospital", "isaac newton south sea bubble", "1720", "stock market bubble", "financial history", "history", "money lessons", "shorts"],
+ "tags": [
+  "south sea bubble",
+  "thomas guy",
+  "guys hospital",
+  "isaac newton south sea bubble",
+  "1720",
+  "stock market bubble",
+  "financial history",
+  "history",
+  "money lessons",
+  "shorts"
+ ],
  "first_comment": "Selling while everyone else is still buying is the hardest move in money. Would you have done it? 🤔👇",
  "facts_checked": {
   "Thomas Guy was a London bookseller who dealt largely in Bibles": "Britannica (Thomas Guy); King's College London (people/thomas-guy); Wikipedia (Wilks & Bettany 1892)",
