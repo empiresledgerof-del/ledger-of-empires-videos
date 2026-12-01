@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-02 - Wed run
+- Metricool's YouTube sync is working again: channel views per day 306 (26 Nov, 002s live), 129 (27 Nov), 612 (28 Nov, 003s + 004s live). Each Short day brings a few hundred views; the channel still has no subscribers in Metricool's totals. No vidIQ analytics today (Wed = topic check).
+- vidIQ keyword check for video 5: "mississippi bubble" ~29.8k searches/month, competition 37, overall 65, +58% growing (top markets BD, US, IE); "john law mississippi bubble" ~28.6k, comp 59; "john law" alone 143k but -30% and mixed with other John Laws; "mississippi company" 6.7k, comp 23, +96%. Lead the title with "Mississippi Bubble", name John Law second.
+- 006s = first "contrast" hook (Newton lost / a Bible seller won), a mini-story from 003's Thomas Guy moment. Compare with 005s (question) and 002s (age-habit, 70% viewed) after 7 days.
+- Commons has no public-domain Thomas Guy portrait the robot can find ("Thomas Guy", "Thomas Guy 1724/engraving/statue/bookseller" all returned nothing or the wrong man, e.g. a Salviati portrait and a Thomas Percy print). Never use a wrong face: used Bible/book footage + the Guy's Hospital engraving instead. Old robot results can be wrong people even when the query is a name: always check portraits.
+- Fact check: Guy's 1720 sale is given as GBP 234,428 (Odlyzko via Wikipedia) or "over GBP 250,000" (PMC article quoting his ledger); said "more than two hundred thousand pounds". Profit (~175k vs ~200k) cut.
+
 ## 2026-11-30 - Mon run
 - vidIQ (YouTube real numbers, 1-29 Nov): 001s 1,092 views (48% viewed); x8yX_LJLr24 330 views, 19 s avg = 70% viewed, 4 likes (by length most likely 002s Rockefeller, 27.1 s); ik5u4ElcqkI 105 views, 14 s = 51% (most likely 003s Carnegie, live 28 Nov, only ~1 day in data); long 001 = 3 views, 002 = 2. 004s and 003 long not in the data yet. Still 0 subscribers.
 - 002s (age-habit hook: "at 16 he tracked every cent") is the first Short to reach 70% average viewed, the strategy's "healthy" line. Its first sentence is a person + concrete action. One video is not a pattern: compare with 004s (paradox) and 005s (question) next.

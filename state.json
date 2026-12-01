@@ -12,13 +12,13 @@
  "next_music_index": 0,
  "posts_this_month": {
   "month": "2026-12",
-  "count": 1,
-  "note": "Nov ended at 7; 005s (2 Dec) is the first December post"
+  "count": 2,
+  "note": "Nov ended at 7; 005s (2 Dec) and 006s (3 Dec) scheduled"
  },
  "vidiq_credits_used": {
   "month": "2026-11",
-  "count": 40,
-  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call; 5 used 30 Nov (channel_analytics by video), balance 115 before that call"
+  "count": 45,
+  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call; 5 used 30 Nov (channel_analytics by video), balance 115 before that call; 5 used 2 Dec (keyword_research mississippi bubble), balance 110 before that call; credits reset 19 Dec"
  },
  "videos": [
   {
@@ -171,6 +171,27 @@
    "music": [
     "growth-decay-density-time.mp3",
     "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
+    "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
+   ]
+  },
+  {
+   "id": "006s-thomas-guy-short",
+   "format": "short",
+   "series": "mini-story",
+   "pillar": "bubbles-crashes",
+   "related": "003-south-sea-newton",
+   "voice": "bf_emma",
+   "hook_style": "contrast",
+   "length_s": 26.1,
+   "slot_pkt": "2026-12-03T16:00",
+   "slot": "A",
+   "metricool_post_id": 450024927,
+   "cloudinary": "ledger-of-empires/006s-thomas-guy-short",
+   "thumb": "thumb_1 NEWTON LOST. THE BIBLE SELLER WON.",
+   "status": "scheduled",
+   "music": [
+    "growth-decay-density-time.mp3",
+    "lament-of-the-ancients-asher-fulero.mp3",
     "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
    ]
   }
