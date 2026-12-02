@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-03 - Thu run
+- vidIQ (YouTube real numbers, 5 Nov-2 Dec): new row W4mWVChYzgY = 650 views, 306 engaged, 18 s avg = 59%, 14 likes (by length 30.8 s: 004s tulip-virus Short, paradox hook). It is the 2nd best Short after 001s (1,092) and has the most likes of any video. 003s Carnegie now 131 views (53%). Long videos: 001 = 4 views, 002 = 2, 003 = 1 (watched to the end). Still 0 subscribers. 005s (live 2 Dec) not in the data yet.
+- Pattern so far (4 Shorts with 3+ days of data): the two bubble Shorts (001s 1,092, 004s 650) beat the two fortune Shorts (002s 330, 003s 131), even though 002s had the best retention. Not yet a pattern by hook; by pillar it is 2 vs 2, so keep watching. Bubbles stay the Shorts pillar this week.
+- 002s 7-day check: 330 views vs 1,000 predicted. Retention was fine (70%), so the miss is idea/reach, not content.
+- 007s = first "you won't believe" hook (South Sea Company lent buyers the money to buy its own shares). Slot B (Sat 02:00).
+- Fact check: "the company lent money to buyers" is in National Archives + Oxford 'Newton and the Mint'; "backed by those same shares" in Helen Paul (via Wikipedia) + Braggion/Frehen/Jerphanion (CEPR/JFQA, citing Dickson). Loan facility opened 25 April 1720, GBP 9 million lent, 5%->4% interest: one source each, cut.
+- Stock: Pixabay "coins counting" from 003 shows modern banknotes, and the "old book pages" clip shows a readable modern catechism title page upside down: never reuse either. A landscape painting with "#fit" in a Short sits small in the middle of a dark frame: works when the painting is dark/blurry at full crop.
+
 ## 2026-12-02 - Wed run
 - Metricool's YouTube sync is working again: channel views per day 306 (26 Nov, 002s live), 129 (27 Nov), 612 (28 Nov, 003s + 004s live). Each Short day brings a few hundred views; the channel still has no subscribers in Metricool's totals. No vidIQ analytics today (Wed = topic check).
 - vidIQ keyword check for video 5: "mississippi bubble" ~29.8k searches/month, competition 37, overall 65, +58% growing (top markets BD, US, IE); "john law mississippi bubble" ~28.6k, comp 59; "john law" alone 143k but -30% and mixed with other John Laws; "mississippi company" 6.7k, comp 23, +96%. Lead the title with "Mississippi Bubble", name John Law second.
