@@ -1,0 +1,108 @@
+{
+ "id": "007s-south-sea-loans-short",
+ "format": "short",
+ "series": "trailer",
+ "pillar": "bubbles-crashes",
+ "related_long": "003-south-sea-newton",
+ "title": "South Sea Bubble: The Company Lent You the Money",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "hook_style": "you-wont-believe",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "YOU WON'T BELIEVE WHO LENT THE MONEY",
+   "say": "You won't believe who lent people the money to buy South Sea shares in seventeen twenty.",
+   "shots": [
+    "r_ssh.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "The South Sea Company itself.",
+   "shots": [
+    "r_ssh.jpg#pan=right"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "You borrowed from it, bought its shares, and those same shares backed the loan.",
+   "shots": [
+    "r_quill.mp4@2",
+    "r_quill.mp4@6"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "You could even pay for new shares in instalments.",
+   "shots": [
+    "r_hourglass.mp4@1"
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "Demand exploded. One share went from about one hundred and twenty-eight pounds to over one thousand.",
+   "shots": [
+    "r_coffee.jpg#fit",
+    "r_medley.jpg#pan=up"
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "In September, it crashed below two hundred. Many who bought late on borrowed money were ruined.",
+   "shots": [
+    "r_hogarth.jpg#pan=in",
+    "r_candles.mp4@1"
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "When the seller lends you the money to buy, who is that deal really for?",
+   "shots": [
+    "r_monument.jpg#pan=left"
+   ]
+  }
+ ],
+ "thumbs": [
+  {
+   "image": "r_ssh.jpg",
+   "lines": [
+    "WHO LENT",
+    "THEM THE",
+    "MONEY?"
+   ],
+   "accent": 2
+  }
+ ],
+ "tags": [
+  "south sea bubble",
+  "south sea company",
+  "1720",
+  "stock market bubble",
+  "buying on margin",
+  "borrowed money",
+  "financial history",
+  "history",
+  "money lessons",
+  "shorts"
+ ],
+ "first_comment": "If the seller offered to lend you the money to buy, would you take it? 🤔👇 (History lesson, not financial advice.)",
+ "facts_checked": {
+  "the South Sea Company lent money to people to buy its shares in 1720": "The National Archives (UK) blog 'The South Sea Bubble of 1720' ('It lent money to potential purchasers'); Oxford 'Newton and the Mint' (history.ox.ac.uk: 'lending money to potential purchasers of its stock'); Braggion, Frehen & Jerphanion, CEPR DP14532 / JFQA 2023 (loan facility opened 25 April 1720)",
+  "loans were backed by those same shares (on the security of its stock)": "Wikipedia South Sea Company (citing Helen Paul 2013: 'cash loans backed by those same shares'); Braggion et al. (citing Dickson 1967: 'lent ... on the security of its stock')",
+  "new share subscriptions could be paid in instalments": "EBSCO Research Starters ('purchase of stocks on an installment plan'); Wikipedia (instalment payments of the money subscriptions due August 1720); verified for 003 (Yale SOM, National Archives)",
+  "price about GBP 128 at the start of 1720, over GBP 1,000 in summer": "EBSCO (128.5 -> 1,000 July); National Archives (peak ~1,050); Britannica; verified for 003",
+  "crash in September 1720, below GBP 200 by the end of September": "National Archives (190); EBSCO (135); Smithsonian; verified for 003/005s",
+  "many who bought late with borrowed money were ruined": "verified for 003 (Britannica, EBSCO, National Archives); Braggion et al. (loan holders incurred large trading losses)",
+  "CUT (one source only): GBP 9 million lent (Dickson via Braggion), GBP 2.5 per GBP 1 of stock, 5% then 4% interest, 450 borrowers, exact instalment deposit": "single source"
+ },
+ "sources": [
+  "The National Archives (UK) blog: The South Sea Bubble of 1720",
+  "University of Oxford, Newton and the Mint: Newton and the South Sea Bubble",
+  "Braggion, Frehen & Jerphanion, 'Credit Provision and Stock Trading: Evidence from the South Sea Bubble', CEPR DP14532 / Journal of Financial and Quantitative Analysis (2023)",
+  "EBSCO Research Starters: Collapse of the South Sea Bubble",
+  "Encyclopaedia Britannica: South Sea Bubble",
+  "Helen J. Paul, The South Sea Bubble: an economic history of its origins and consequences (2013), via Wikipedia"
+ ],
+ "thumb_choice": 1
+}
