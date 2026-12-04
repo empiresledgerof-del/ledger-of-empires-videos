@@ -3,7 +3,7 @@
  "format": "long",
  "series": "How ... Got Rich",
  "pillar": "great-fortunes",
- "status": "draft",
+ "status": "rendered",
  "title": "Mansa Musa: So Rich He Made Gold Cheap",
  "voice": "bm_lewis",
  "speed": 0.95,
@@ -25,7 +25,12 @@
      "kind": "video"
     }
    ],
-   "hook": "TOO MUCH GOLD"
+   "hook": "TOO MUCH GOLD",
+   "shots": [
+    "s0_0.jpg#pan=in",
+    "s0_1.jpg#pan=left",
+    "s21_0.jpg#pan=in"
+   ]
   },
   {
    "mood": "mystery",
@@ -39,6 +44,11 @@
      "q": "sand dunes desert",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s7_0.jpg#pan=in",
+    "s11_0.mp4@1",
+    "s26_1.jpg#pan=up"
    ]
   },
   {
@@ -60,11 +70,15 @@
      "q": "old book candle",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s3_0.jpg#pan=in",
+    "s3_1.mp4@1"
    ]
   },
   {
    "mood": "mystery",
-   "say": "The king before him, Musa said, did not believe the ocean had an end. So he sent two hundred ships west into the Atlantic, with orders not to return until they reached the other side.",
+   "say": "The king before him, Musa said, did not believe the ocean had an end. So he sent two hundred ships full of men, and two hundred more with supplies, west into the Atlantic, with orders not to return until they reached the other side.",
    "find": [
     {
      "q": "Ludolf Bakhuizen ships",
@@ -74,6 +88,10 @@
      "q": "ocean waves storm",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s4_0.jpg#pan=right",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -88,6 +106,10 @@
      "q": "stormy sea waves",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s5_0.jpg#pan=in",
+    "s5_1.mp4@1"
    ]
   },
   {
@@ -102,6 +124,10 @@
      "q": "sea horizon sunset",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s6_0.jpg#pan=left",
+    "s6_1.mp4@1"
    ]
   },
   {
@@ -116,6 +142,10 @@
      "q": "candle flame dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s32_1.jpg#pan=in",
+    "s7_1.mp4@1"
    ]
   },
   {
@@ -130,6 +160,10 @@
      "q": "gold dust",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s8_0.jpg#pan=in",
+    "s32_1.jpg#pan=in"
    ]
   },
   {
@@ -151,6 +185,10 @@
      "q": "West Africa map 1700",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s10_0.jpg#pan=right",
+    "s10_1.jpg#pan=in"
    ]
   },
   {
@@ -165,6 +203,10 @@
      "q": "salt crystals",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s11_0.mp4@1",
+    "s36_0.jpg#pan=left"
    ]
   },
   {
@@ -179,6 +221,10 @@
      "q": "camels desert sunset",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s11_0.mp4@4",
+    "s10_1.jpg#pan=left"
    ]
   },
   {
@@ -193,6 +239,10 @@
      "q": "old scale balance",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s13_0.jpg#pan=in",
+    "s3_1.mp4@6"
    ]
   },
   {
@@ -207,6 +257,10 @@
      "q": "desert caravan",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s11_0.mp4@5",
+    "s36_0.jpg#pan=in"
    ]
   },
   {
@@ -221,6 +275,10 @@
      "q": "camels walking sand",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s11_0.mp4@2",
+    "s0_0.jpg#pan=right"
    ]
   },
   {
@@ -232,7 +290,7 @@
   },
   {
    "mood": "tension",
-   "say": "In July, thirteen twenty-four, the caravan reached Cairo, capital of the Mamluk sultans. Musa would stay about three months.",
+   "say": "In the summer of thirteen twenty-four, the caravan reached Cairo, capital of the Mamluk sultans. Musa would stay about three months.",
    "find": [
     {
      "q": "David Roberts Cairo 1839",
@@ -242,6 +300,10 @@
      "q": "Pyramids of Giza David Roberts",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s17_1.jpg#pan=right",
+    "s17_0.jpg#pan=in"
    ]
   },
   {
@@ -256,6 +318,10 @@
      "q": "candle flame",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s18_0.jpg#pan=in",
+    "s18_1.mp4@1"
    ]
   },
   {
@@ -270,6 +336,10 @@
      "q": "gold coins pouring",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s19_0c.jpg#pan=up",
+    "s21_0.jpg#pan=in"
    ]
   },
   {
@@ -280,6 +350,9 @@
      "q": "gold nugget macro",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s7_0.jpg#pan=in"
    ]
   },
   {
@@ -301,7 +374,11 @@
     "suffix": " dirhams",
     "label": "for one mithqal of gold, down from 25 before Musa came",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s21_0.jpg#pan=in",
+    "s21_1.jpg#pan=in"
+   ]
   },
   {
    "mood": "tension",
@@ -318,7 +395,10 @@
     "suffix": " years",
     "label": "before gold's price recovered, said al-Umari",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s22_0.mp4@1"
+   ]
   },
   {
    "mood": "reflective",
@@ -332,6 +412,10 @@
      "q": "Mosque of Sultan Hassan David Roberts",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s23_1.jpg#pan=in",
+    "s21_0.jpg#pan=out"
    ]
   },
   {
@@ -346,6 +430,10 @@
      "q": "river nile sunset",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s17_0.jpg#pan=left",
+    "s0_1.jpg#pan=right"
    ]
   },
   {
@@ -367,6 +455,10 @@
      "q": "Mansa Musa Catalan Atlas detail",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s10_1.jpg#pan=right",
+    "s26_1.jpg#pan=down"
    ]
   },
   {
@@ -381,6 +473,10 @@
      "q": "medieval money lender",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s3_1.mp4@10",
+    "s0_1.jpg#pan=in"
    ]
   },
   {
@@ -391,11 +487,15 @@
      "q": "empty purse coins",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s27_0.mp4@1",
+    "s7_1.mp4@4"
    ]
   },
   {
    "mood": "triumph",
-   "say": "But Musa also brought home something that lasted longer than gold. He returned with scholars from Egypt, and he built.",
+   "say": "But Musa also brought home something that lasted longer than gold. He returned with scholars, and he built.",
    "find": [
     {
      "q": "Timbuktu Heinrich Barth",
@@ -405,11 +505,15 @@
      "q": "old books library",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s37_1.jpg#pan=right",
+    "s29_0.jpg#pan=in"
    ]
   },
   {
    "mood": "triumph",
-   "say": "In Timbuktu, he had a great mosque raised from mud brick and wood, the Djinguereber. Parts of it still stand today, about seven hundred years later. And Timbuktu grew into one of Africa's great centres of trade and learning.",
+   "say": "In Timbuktu, he had a great mosque raised from mud brick and wood, the Djinguereber. The mosque still stands today, rebuilt and restored many times over nearly seven hundred years. And Timbuktu grew into one of Africa's great centres of trade and learning.",
    "find": [
     {
      "q": "Djingareyber mosque Timbuktu",
@@ -419,6 +523,10 @@
      "q": "Timbuktu mosque 1905",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s30_0.jpg#pan=in",
+    "s29_0.jpg#pan=left"
    ]
   },
   {
@@ -433,6 +541,11 @@
      "q": "Catalan Atlas Africa",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s31_0.jpg#pan=in",
+    "s26_1.jpg#pan=up",
+    "s7_0.jpg#pan=in"
    ]
   },
   {
@@ -447,6 +560,10 @@
      "q": "Mansa Musa portrait",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s0_0.jpg#pan=out",
+    "s32_1.jpg#pan=out"
    ]
   },
   {
@@ -461,6 +578,10 @@
      "q": "sand ruins desert",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s33_0.jpg#pan=in",
+    "s10_0.jpg#pan=right"
    ]
   },
   {
@@ -478,6 +599,9 @@
      "q": "hourglass sand time",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s35_0.mp4@1"
    ]
   },
   {
@@ -492,6 +616,10 @@
      "q": "coins stack",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s7_0.jpg#pan=out",
+    "s21_1.jpg#pan=in"
    ]
   },
   {
@@ -506,6 +634,11 @@
      "q": "Timbuktu engraving",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s10_0.jpg#pan=left",
+    "s37_1.jpg#pan=in",
+    "s11_0.mp4@5"
    ]
   },
   {
@@ -520,7 +653,106 @@
      "q": "candle quill",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s38_0.jpg#pan=in",
+    "s27_0.mp4@3"
    ]
   }
- ]
+ ],
+ "thumbs": [
+  {
+   "image": "s7_0.jpg",
+   "lines": [
+    "TOO MUCH",
+    "GOLD"
+   ],
+   "accent": 1,
+   "side": "right",
+   "focus": "left"
+  },
+  {
+   "image": "s32_1.jpg",
+   "lines": [
+    "GOLD GOT",
+    "CHEAPER"
+   ],
+   "accent": 1,
+   "side": "right",
+   "focus": "left"
+  },
+  {
+   "image": "s19_0c.jpg",
+   "lines": [
+    "HE BROKE",
+    "CAIRO'S GOLD"
+   ],
+   "accent": 1,
+   "side": "left",
+   "focus": "center"
+  }
+ ],
+ "thumb_choice": 1,
+ "title_options": [
+  "Mansa Musa: So Rich He Made Gold Cheap",
+  "Mansa Musa: The King Who Made Gold Cheap",
+  "Mansa Musa: Richest Man Who Ever Lived?",
+  "How Mansa Musa Got Rich (Then Went Into Debt)",
+  "Mansa Musa Gave Away So Much Gold It Lost Value",
+  "Mansa Musa: 12 Years of Cheap Gold in Cairo",
+  "Mansa Musa's Gold Trip That Shook Cairo",
+  "Mansa Musa: The Richest King Who Borrowed",
+  "Mansa Musa: Too Much Gold for One City",
+  "Mansa Musa and the Price of Gold",
+  "How Mansa Musa Got So Rich"
+ ],
+ "facts_checked": {
+  "Musa reached Cairo in July 1324 on hajj and stayed about three months": "Wikipedia Mansa Musa (arrived July 1324, left 18 Oct); World History Encyclopedia (reached Cairo in July, stayed three months); Smithsonian, NatGeo, History.com (hajj 1324)",
+  "gave gold to the treasury, emirs and officials; Cairenes made incalculable profits; 'flooded Cairo with his benefactions'": "al-Umari, trans. Levtzion & Hopkins, Corpus of Early Arabic Sources (via World History Commons and Boston University African Studies Center)",
+  "mithqal of gold never below 25 dirhams before; 22 or less after; about 12 years": "al-Umari (World History Commons; BU African Studies); Wikipedia; NatGeo, History.com, Smithsonian (12 years); Britannica (10-25% fall, at least 12 years)",
+  "refused to kiss the ground before the Sultan; bowed to God who created him; came for the pilgrimage and nothing else": "al-Umari (BU; WHC); Wikipedia; World History Encyclopedia",
+  "Musa's own story of predecessor: 200 ships, one returned (river in the sea), 2,000 ships, Musa deputy, never seen again; single source; some historians think he invented it": "Wikipedia 'Atlantic voyage of the predecessor of Mansa Musa' and 'Mansa Musa'; Big Think; History.com (deputy, went missing at sea); World History Encyclopedia (large fleet, never seen again). Predecessor's name not given (Abu Bakr II attribution disputed): not named",
+  "ruled from around 1312": "Wikipedia (1312 most widely accepted); NatGeo (1312-1337); History.com (1312)",
+  "Mali built by Sundiata a few generations earlier; gold regions like Bambuk": "Britannica (Sundiata, Bambuk); World History Encyclopedia (Sundiata 1235, Galam, Bambuk, Bure)",
+  "salt from Sahara (Taghaza) traded for gold dust by camel": "World History Encyclopedia (gold dust for salt from the Sahara, camel caravans); Britannica (Taghaza salt deposits)",
+  "kings taxed trade, collected tribute, bought and resold goods": "World History Encyclopedia Mali Empire (taxed passage of goods; bought and resold); Wikipedia Mansa Musa (riches from trade, tribute, taxes) ; WHE Mansa Musa (taxes on trade, tribute)",
+  "caravan: tens of thousands; one estimate 60,000; numbers treated as rhetorical": "NatGeo, History.com, World History Encyclopedia (tens of thousands); Britannica (some 60,000); Wikipedia (modern historians: rhetorical not statistical); Smithsonian (no accurate way)",
+  "ran short of money on the way home, borrowed from Cairo merchants, left Egypt in debt": "Wikipedia (ran out of money, borrowed from merchants; al-Umari and Ibn Khaldun); World History Encyclopedia (left Cairo in debt)",
+  "returned with scholars from Egypt; built in Timbuktu": "Britannica (established Egyptian scholars in Timbuktu and Gao); NatGeo (built mosques and public buildings in Gao and Timbuktu)",
+  "Djinguereber mosque, mud brick and wood, commissioned by Musa; parts still stand (~700 years)": "History.com (commissioned, mudbrick and wood); Wikipedia Djinguereber Mosque (built 1327); World History Encyclopedia (completed by 1330)",
+  "Timbuktu a great centre of trade and learning": "NatGeo (major Islamic university centre in 14th c.); World History Encyclopedia (trade centre, centre of learning)",
+  "Catalan Atlas c.1375, Majorca; Musa on throne, gold crown, holding gold; caption richest and noblest ruler because of abundance of gold; earliest surviving map to show him": "British Library blog 'African kings on medieval and renaissance maps'; Smithsonian (Majorca c.1375); History.com; World History Encyclopedia",
+  "$400 billion figures online; no honest way to calculate": "Ancient Origins fact check ('400 billion'); History.com ('nearly impossible to quantify'); Smithsonian ('no accurate way'); Wikipedia (Collet: cannot be calculated)",
+  "quote 'imagine as much gold as you think a human being could possess and double it' (one historian)": "History.com (Rudolph Ware); Smithsonian (Ware)",
+  "Mali in decline within about a century: succession fights, shifting trade routes, Songhai": "World History Encyclopedia (in decline by 15th c.; civil wars, shifting routes, Songhai); Britannica (Gao rebelled c.1400)",
+  "CUT (single source or disputed): camped by the Pyramids 3 days, 50,000 dinar loan, high interest, lenders never repaid, 18 tons of gold, camels x 300 lb, Schultz 'normal fluctuations', Abu Bakr II name, al-Sahili as architect": "single source / disputed",
+  "CHANGED after review": "scholars 'from Egypt' cut (sources differ: Egypt vs Middle East/Granada); 'parts still stand' -> 'still stands, rebuilt and restored many times'; first fleet = 200 ships of men + 200 of supplies (al-Umari via Wikipedia, Big Think); 'July' -> 'summer' (one source for July)"
+ },
+ "sources": [
+  "al-Umari, Masalik al-absar, trans. in Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History (Cambridge, 1981), via World History Commons and Boston University African Studies Center",
+  "Encyclopaedia Britannica: Musa I of Mali; Mali (historical empire)",
+  "National Geographic Education: Mansa Musa (Musa I of Mali)",
+  "Smithsonian Magazine: The Richest Man Who Ever Lived",
+  "History.com: Who Was the Richest Man in History? Mansa Musa",
+  "World History Encyclopedia: Mansa Musa I; Mali Empire",
+  "British Library: African kings on medieval and renaissance maps",
+  "Wikipedia: Mansa Musa; Atlantic voyage of the predecessor of Mansa Musa; Djinguereber Mosque",
+  "Big Think: Mansa Musa and the Atlantic voyage"
+ ],
+ "description_intro": "Mansa Musa, king of Mali, rode into Cairo in 1324 on his way to Mecca and gave away so much gold that gold itself got cheaper. An Arab historian wrote that its price still had not recovered twelve years later. This is the true story of where Mali's gold came from, why the richest king anyone had seen left Egypt in debt, and the money lesson his gold still teaches about inflation.",
+ "tags": [
+  "mansa musa",
+  "mansa musa richest man",
+  "mali empire",
+  "mansa musa gold",
+  "richest man in history",
+  "mansa musa hajj",
+  "timbuktu",
+  "catalan atlas",
+  "history of money",
+  "inflation history",
+  "financial history",
+  "how got rich"
+ ],
+ "first_comment": "If you had Mansa Musa's gold, what would you spend, and what would you keep? 🤔👇 (History lesson, not financial advice.)"
 }
