@@ -38,7 +38,7 @@ status "draft" in state.json so the next run can use it), then report.
    clone to `/home/claude/ledger-of-empires-videos` (depth 1). Use `git -c push.negotiate=true push` when pushing.
 2. `bash engine/setup.sh` (Kokoro voice model + pronunciation data, data only). `pip install --break-system-packages librosa cairosvg` only if a step needs them.
 3. Read `state.json`, `channel/strategy.md`, `channel/content_plan.md`, `channel/thumbnail_playbook.md`, `channel/learnings.md`,
-   last 14 rows of `channel/performance.csv`. Reset `posts_this_month` if the month changed.
+   last 14 rows of `channel/performance.csv`, and the newest file in `channel/research/` if any. Reset `posts_this_month` if the month changed.
 
 ### 1. Analyse (vidIQ + Metricool)
 - Mon/Thu/Sat runs: `vidiq_channel_analytics` channelId `UCguw0CrIGs24JV6T6Frfxuw`, dimensions ["video"], metrics
@@ -50,6 +50,14 @@ status "draft" in state.json so the next run can use it), then report.
 - Update `channel/performance.csv` (overwrite numbers for existing ids). After 7 days fill `miss_reason`
   (idea / packaging=CTR / content=retention) vs `predicted_7d_views`. Write dated findings to `channel/learnings.md`;
   call something a pattern only after 3+ videos. Apply what you learned today.
+
+### 1b. Weekly research agent (Sat run only, before the long video)
+Spawn ONE research agent (Agent tool, subagent_type "general-purpose") to study what is working NOW in our niche
+(money history, business history, bubbles, fortunes, empires): WebSearch for recent viral videos/Shorts and their view counts,
+plus at most ONE vidIQ call (`vidiq_outliers` or `vidiq_trending_videos` on "money history") within the credit budget.
+It writes channel/research/<YYYY-MM-DD>.md: 10 topic ideas with angle + proof (views, link), 5 hook styles that are winning in
+Shorts this week, title patterns, and anything to avoid. Next week's runs read the newest research file in step 0 and use it
+to pick topics and hooks (still verify every fact yourself).
 
 ### 2. Long video (Sat run only)
 1. **Topic**: next unused row of `channel/content_plan.md` (videos 1-8 = only "Bubbles & crashes" and "Great fortunes",
@@ -88,6 +96,17 @@ status "draft" in state.json so the next run can use it), then report.
 - Reuse the long video's stock: `ln -sfn ../<long-id>/stock build/<short-id>/stock`; fetch new items only when needed
   (request `orient` is portrait automatically for Shorts). 1 thumb (1080x1920). Render takes ~2 min.
 
+### 3b. Review agent (every run, before publishing)
+Spawn ONE independent reviewer with the Agent tool (subagent_type "general-purpose", run_in_background false). Give it the
+video id and tell it to read CLAUDE.md "Hard rules", videos/<id>/script.json, build/<id>/check_*.jpg, thumb_check.jpg and
+render_info.json, and to:
+- re-check EVERY number, date, name and quote in `say`, `stat`, `hook` and the title with its own WebSearch (2+ sources);
+- look at every check frame (captions readable, art matches the narration, no modern/wrong-person/gory image, cards fit);
+- judge packaging: is the title <= 50 chars, true, keyword first; does the thumbnail read at 320x180; is the hook in the first sentence;
+- answer PASS, or FIX with a numbered list (what, where, why, the source).
+Save its answer to build/<id>/review.md. Fix every FIX item (re-render if visuals/voice change), then publish.
+If the reviewer and you disagree on a fact, cut the fact. Note the reviewer's findings in learnings.md when they teach something.
+
 ### 4. Publish
 1. `git add` the video folder + state, commit, push (final.mp4 under 95 MB).
 2. Cloudinary `upload-asset` resource_type video, file
@@ -115,6 +134,8 @@ status "draft" in state.json so the next run can use it), then report.
 - Never upload other people's videos or clips. Footage only from Pixabay and public-domain/CC0 Wikimedia Commons via the robot.
 - Never invent facts, quotes or numbers. If unsure, leave it out. Present legends as legends.
 - Keep every video original and varied (YouTube "inauthentic content" policy): different story, structure, hooks, art, voice.
+- Voice: `make_video.py voice` speaks sentence by sentence with small pace changes, varied pauses and soft breaths
+  (engine `humanize`). Write `say` text with natural rhythm: short punchy lines before reveals, questions, commas for breath.
 - Music: only instrumental underscore from music/tracks.json (no vocals, no drums), mixed ~18 dB under the voice.
 - Never put API keys or passwords in the repo. Free tools only: never buy or upgrade anything.
 - If a connector fails twice, report it to the owner (he may need to reconnect it in Claude Settings -> Connectors).

@@ -99,14 +99,49 @@ def sheet(vid):
     S.save(bd / "sheet.jpg", quality=85); print("sheet:", bd / "sheet.jpg")
 
 
+def _breath(V, np, rng, dur):
+    """A soft, short in-breath: band-limited noise with a rise-and-fall envelope, very quiet."""
+    n = int(V.SR * dur); x = rng.standard_normal(n).astype(np.float32)
+    x = np.convolve(x, np.ones(6) / 6, mode="same"); x -= np.convolve(x, np.ones(80) / 80, mode="same")
+    env = np.sin(np.linspace(0, np.pi, n)) ** 1.5
+    return x * env * 0.018
+
+
+def humanize(V, np, v, text, voice, base_speed, rng):
+    """Speak sentence by sentence like a narrator: small pace changes, varied pauses, a soft breath now and then."""
+    import re
+    sents = [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s]
+    parts = []
+    for k, s in enumerate(sents):
+        w = len(s.split())
+        speed = base_speed * rng.uniform(0.975, 1.025)
+        if w <= 6: speed *= 0.95                    # short dramatic lines land slower
+        if s.endswith("?"): speed *= 0.98
+        a = v.speak(s, voice, speed)
+        idx = np.where(np.abs(a) > 0.01)[0]
+        if len(idx): a = a[max(idx[0] - 120, 0): idx[-1] + 600]
+        parts.append(a)
+        if k < len(sents) - 1:
+            nxt = sents[k + 1]
+            gap = rng.uniform(0.28, 0.42)
+            if s.endswith("?") or w <= 6: gap += 0.25          # let a question or a punch line breathe
+            if len(nxt.split()) <= 6: gap += 0.15             # beat before a short reveal
+            sil = np.zeros(int(V.SR * gap), np.float32)
+            if gap > 0.5 and rng.random() < 0.55:              # soft breath in the longer gaps
+                b = _breath(V, np, rng, min(0.32, gap - 0.12)); j = len(sil) - len(b) - int(0.05 * V.SR)
+                sil[max(0, j):max(0, j) + len(b)] += b
+            parts.append(sil)
+    a = np.concatenate(parts)
+    return np.concatenate([np.zeros(int(0.06 * V.SR), np.float32), a, np.zeros(int(0.1 * V.SR), np.float32)])
+
+
 def voices(vid):
     import voice as V, numpy as np
     spec = load(vid); bd = bdir(vid); v = V.Voice(); out = {}
-    total = 0.0
+    total = 0.0; rng = np.random.default_rng(abs(hash(vid)) % (2 ** 32))
     for i, sc in enumerate(spec["scenes"]):
         if "say" not in sc: continue
-        a = v.speak(sc["say"], sc.get("voice", spec["voice"]), spec.get("speed", 0.95))
-        idx = np.where(np.abs(a) > 0.01)[0]; a = a[max(idx[0] - 240, 0): idx[-1] + 2400]
+        a = humanize(V, np, v, sc["say"], sc.get("voice", spec["voice"]), spec.get("speed", 0.95), rng)
         p = bd / f"vo_{i}.wav"; V.save_wav(p, a); out[i] = p; total += len(a) / V.SR
     if V.MISSING:
         raise SystemExit(f"STOP: these words would be spelled out letter by letter: {sorted(V.MISSING)}. "
