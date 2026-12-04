@@ -1,0 +1,71 @@
+{
+ "id": "008s-john-law-short",
+ "orient": "portrait",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "John Law Casimir Balthazar",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_1",
+   "q": "John Law of Lauriston portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_0",
+   "q": "Bloomsbury Square engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_1",
+   "q": "sword",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "Newgate prison engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s2_1",
+   "q": "candle dark",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "Banque Royale billet 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_1",
+   "q": "Rue Quincampoix 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_0",
+   "q": "Het groote tafereel der dwaasheid",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_1",
+   "q": "gold coins",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "Mississippi Bubble 1720 caricature",
+   "kind": "commons"
+  },
+  {
+   "name": "s5_1",
+   "q": "Canaletto Venice",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_0",
+   "q": "hourglass",
+   "kind": "video"
+  }
+ ]
+}

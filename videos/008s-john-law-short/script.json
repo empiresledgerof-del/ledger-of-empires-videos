@@ -1,0 +1,121 @@
+{
+ "id": "008s-john-law-short",
+ "format": "short",
+ "series": "mini-story",
+ "pillar": "bubbles-crashes",
+ "related_long": null,
+ "title": "Sentenced to Death, Then He Ran France's Money",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "hook_style": "paradox",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "SENTENCED TO DEATH. THEN HE RAN FRANCE'S MONEY",
+   "say": "A man sentenced to death for murder ended up running France's money.",
+   "find": [
+    {
+     "q": "John Law Casimir Balthazar",
+     "kind": "commons"
+    },
+    {
+     "q": "John Law of Lauriston portrait",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "In sixteen ninety-four, John Law killed a man in a duel in London.",
+   "find": [
+    {
+     "q": "Bloomsbury Square engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "sword",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "He escaped prison and fled abroad.",
+   "find": [
+    {
+     "q": "Newgate prison engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "candle dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "In Paris, he sold paper money and Mississippi Company shares.",
+   "find": [
+    {
+     "q": "Banque Royale billet 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "Rue Quincampoix 1720",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "In one year, a share went from about five hundred livres to ten thousand.",
+   "find": [
+    {
+     "q": "Het groote tafereel der dwaasheid",
+     "kind": "commons"
+    },
+    {
+     "q": "gold coins",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "By seventeen twenty, he ran France's finances. Then it all crashed, and he died poor in Venice.",
+   "find": [
+    {
+     "q": "Mississippi Bubble 1720 caricature",
+     "kind": "commons"
+    },
+    {
+     "q": "Canaletto Venice",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "One man printed the money and sold the shares. Who was checking him?",
+   "find": [
+    {
+     "q": "hourglass",
+     "kind": "video"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "john law",
+  "mississippi bubble",
+  "mississippi company",
+  "1720",
+  "paper money",
+  "financial history",
+  "history",
+  "stock market bubble",
+  "money lessons",
+  "shorts"
+ ],
+ "first_comment": "Would you trust one person to print the money AND sell the shares? 🤔👇 (History lesson, not financial advice.)"
+}
