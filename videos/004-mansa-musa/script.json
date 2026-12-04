@@ -1,0 +1,526 @@
+{
+ "id": "004-mansa-musa",
+ "format": "long",
+ "series": "How ... Got Rich",
+ "pillar": "great-fortunes",
+ "status": "draft",
+ "title": "Mansa Musa: So Rich He Made Gold Cheap",
+ "voice": "bm_lewis",
+ "speed": 0.95,
+ "scenes": [
+  {
+   "mood": "tension",
+   "say": "Cairo, the summer of thirteen twenty-four. A king from West Africa rides into one of the richest cities on Earth. Over the next three months, he gives away so much gold that gold itself gets cheaper. Twelve years later, a historian wrote that its price still had not recovered.",
+   "find": [
+    {
+     "q": "Mansa Musa Catalan Atlas",
+     "kind": "commons"
+    },
+    {
+     "q": "David Roberts Cairo",
+     "kind": "commons"
+    },
+    {
+     "q": "gold nugget",
+     "kind": "video"
+    }
+   ],
+   "hook": "TOO MUCH GOLD"
+  },
+  {
+   "mood": "mystery",
+   "say": "His name was Mansa Musa, the ruler of Mali. Some call him the richest person who ever lived. But where did all that gold come from? Why did a king that rich leave Egypt in debt? And what does a flood of gold have to do with the prices you pay today?",
+   "find": [
+    {
+     "q": "Catalan Atlas Cresques",
+     "kind": "commons"
+    },
+    {
+     "q": "sand dunes desert",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter One",
+    "title": "The Empty Throne"
+   },
+   "mood": "mystery"
+  },
+  {
+   "mood": "mystery",
+   "say": "Mansa Musa told the story of how he became king himself, in Cairo. An Arab scholar named al-Umari wrote it down.",
+   "find": [
+    {
+     "q": "Arabic manuscript 14th century",
+     "kind": "commons"
+    },
+    {
+     "q": "old book candle",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "The king before him, Musa said, did not believe the ocean had an end. So he sent two hundred ships west into the Atlantic, with orders not to return until they reached the other side.",
+   "find": [
+    {
+     "q": "Ludolf Bakhuizen ships",
+     "kind": "commons"
+    },
+    {
+     "q": "ocean waves storm",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Only one ship came back. Its captain said the others had been swept away by something like a river in the middle of the sea.",
+   "find": [
+    {
+     "q": "Willem van de Velde storm",
+     "kind": "commons"
+    },
+    {
+     "q": "stormy sea waves",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "The king did not accept that answer. He prepared two thousand ships, left Musa behind as his deputy, and sailed west himself. Imagine it. A king who gave up his throne to find the edge of the ocean. He was never seen again.",
+   "find": [
+    {
+     "q": "Aivazovsky ship storm",
+     "kind": "commons"
+    },
+    {
+     "q": "sea horizon sunset",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "That, Musa said, is how he became king. It is a remarkable story, and it comes from a single source. Some historians wonder if Musa invented it, to explain how he took the throne. We will never know.",
+   "find": [
+    {
+     "q": "Mansa Musa",
+     "kind": "commons"
+    },
+    {
+     "q": "candle flame dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "What we do know is what he inherited, around thirteen twelve. And it was one of the richest kingdoms in the world.",
+   "find": [
+    {
+     "q": "Mali Empire map",
+     "kind": "commons"
+    },
+    {
+     "q": "gold dust",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Two",
+    "title": "Gold for Salt"
+   },
+   "mood": "mystery"
+  },
+  {
+   "mood": "mystery",
+   "say": "Mali stretched across West Africa, along the great bend of the Niger River. It had been built a few generations earlier by a ruler named Sundiata. And inside its borders lay gold fields, in regions like Bambuk.",
+   "find": [
+    {
+     "q": "Niger river Barth",
+     "kind": "commons"
+    },
+    {
+     "q": "West Africa map 1700",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Here is the part most people miss. In Mali, salt was precious. It came from deep in the Sahara, from mines like Taghaza, carried south on camels and traded for gold dust. That sounds like a strange deal. But you cannot eat gold, and in the heat of the Sahel, people and animals need salt to live.",
+   "find": [
+    {
+     "q": "camel caravan desert",
+     "kind": "video"
+    },
+    {
+     "q": "salt crystals",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "So gold flowed north, salt flowed south, and Mali sat in the middle of the road.",
+   "find": [
+    {
+     "q": "Sahara caravan engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "camels desert sunset",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "And Mali's kings had a clever position. They did not have to dig most of that gold themselves. They taxed the trade that passed through their lands, collected tribute from the regions they ruled, and bought goods to sell for more. Keep that in mind. It is the real secret of this fortune, and we will come back to it at the end.",
+   "find": [
+    {
+     "q": "Timbuktu Caillie",
+     "kind": "commons"
+    },
+    {
+     "q": "old scale balance",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Musa was also a devout Muslim. And in thirteen twenty-four, he set out on the pilgrimage to Mecca, the hajj.",
+   "find": [
+    {
+     "q": "Hajj caravan engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "desert caravan",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "How big was his caravan? Arab writers described tens of thousands of people, and camels carrying loads of gold dust. One estimate says sixty thousand people. Modern historians treat these numbers as storytelling more than counting. But even the careful version is a city on the move.",
+   "find": [
+    {
+     "q": "caravan desert painting",
+     "kind": "commons"
+    },
+    {
+     "q": "camels walking sand",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Three",
+    "title": "Three Months in Cairo"
+   },
+   "mood": "tension"
+  },
+  {
+   "mood": "tension",
+   "say": "In July, thirteen twenty-four, the caravan reached Cairo, capital of the Mamluk sultans. Musa would stay about three months.",
+   "find": [
+    {
+     "q": "David Roberts Cairo 1839",
+     "kind": "commons"
+    },
+    {
+     "q": "Pyramids of Giza David Roberts",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "First came a test of pride. At court, Musa was expected to kiss the ground before the Sultan. He refused. He had come, he said, for the pilgrimage and nothing else. When he finally bowed, he said he was bowing to God, who created him.",
+   "find": [
+    {
+     "q": "Citadel Cairo David Roberts",
+     "kind": "commons"
+    },
+    {
+     "q": "candle flame",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "Then he started giving. Al-Umari wrote that Musa sent many loads of gold to the royal treasury, and gave gold to the emirs and officials of the court. His people spent freely in the markets. The merchants of Cairo, al-Umari said, made incalculable profits. In his words, this man flooded Cairo with his benefactions.",
+   "find": [
+    {
+     "q": "Cairo bazaar David Roberts",
+     "kind": "commons"
+    },
+    {
+     "q": "gold coins pouring",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "And then something strange happened to the price of gold.",
+   "find": [
+    {
+     "q": "gold nugget macro",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "In Cairo, gold was priced in silver coins called dirhams. Before Musa came, al-Umari wrote, one measure of gold, a mithqal, never went below twenty-five dirhams. After his visit, it was twenty-two, or less.",
+   "find": [
+    {
+     "q": "Mamluk dinar",
+     "kind": "commons"
+    },
+    {
+     "q": "Mamluk dirham",
+     "kind": "commons"
+    }
+   ],
+   "stat": {
+    "value": 22,
+    "prefix": "",
+    "suffix": " dirhams",
+    "label": "for one mithqal of gold, down from 25 before Musa came",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "tension",
+   "say": "And it stayed down for about twelve years.",
+   "find": [
+    {
+     "q": "hourglass",
+     "kind": "video"
+    }
+   ],
+   "stat": {
+    "value": 12,
+    "prefix": "",
+    "suffix": " years",
+    "label": "before gold's price recovered, said al-Umari",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "reflective",
+   "say": "Think about what that means. The gold had not changed. It shone just the same. There was simply more of it in Cairo, so each piece bought a little less.",
+   "find": [
+    {
+     "q": "gold bars",
+     "kind": "video"
+    },
+    {
+     "q": "Mosque of Sultan Hassan David Roberts",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Was it really Musa alone? Historians cannot be sure. Medieval numbers are rough, and markets move for many reasons. But to people at the time, one visitor had moved the price of gold in one of the great cities of the world.",
+   "find": [
+    {
+     "q": "Cairo 1800s engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "river nile sunset",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Four",
+    "title": "The Long Way Home"
+   },
+   "mood": "lament"
+  },
+  {
+   "mood": "lament",
+   "say": "Now here is the twist. After Mecca, on the way home, the king with more gold than anyone had ever seen ran short of money.",
+   "find": [
+    {
+     "q": "desert wind sand",
+     "kind": "video"
+    },
+    {
+     "q": "Mansa Musa Catalan Atlas detail",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "Back in Cairo, he borrowed from merchants. Mali's king left Egypt in debt. Think about that. The man whose gold had just pushed down the price of gold now needed a loan.",
+   "find": [
+    {
+     "q": "quill writing",
+     "kind": "video"
+    },
+    {
+     "q": "medieval money lender",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "So that answers our second question. You can own more gold than anyone alive, and still run out of cash, if you spend faster than your money can reach you.",
+   "find": [
+    {
+     "q": "empty purse coins",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "But Musa also brought home something that lasted longer than gold. He returned with scholars from Egypt, and he built.",
+   "find": [
+    {
+     "q": "Timbuktu Heinrich Barth",
+     "kind": "commons"
+    },
+    {
+     "q": "old books library",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "In Timbuktu, he had a great mosque raised from mud brick and wood, the Djinguereber. Parts of it still stand today, about seven hundred years later. And Timbuktu grew into one of Africa's great centres of trade and learning.",
+   "find": [
+    {
+     "q": "Djingareyber mosque Timbuktu",
+     "kind": "commons"
+    },
+    {
+     "q": "Timbuktu mosque 1905",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "His fame travelled north too. Around thirteen seventy-five, a mapmaker on the island of Majorca drew the Catalan Atlas. In the middle of Africa sits Musa on a throne, with a gold crown, holding a piece of gold. The caption calls him the richest and noblest ruler in the region, because of the abundance of gold in his lands. According to the British Library, it is the earliest surviving map to show him.",
+   "find": [
+    {
+     "q": "Catalan Atlas sheet",
+     "kind": "commons"
+    },
+    {
+     "q": "Catalan Atlas Africa",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "So was he the richest person who ever lived? You may have seen numbers online like four hundred billion dollars. Historians say there is no honest way to calculate that. The records are too rough, and his wealth was a whole kingdom, not a bank account. As one historian put it, imagine as much gold as you think a human being could possess, and double it.",
+   "find": [
+    {
+     "q": "gold treasure",
+     "kind": "video"
+    },
+    {
+     "q": "Mansa Musa portrait",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "And Mali after Musa? Within about a century, it was in decline, weakened by fights over the throne, changing trade routes, and the rise of a new power, Songhai.",
+   "find": [
+    {
+     "q": "Gao tomb of Askia",
+     "kind": "commons"
+    },
+    {
+     "q": "sand ruins desert",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Five",
+    "title": "What the Gold Teaches"
+   },
+   "mood": "reflective"
+  },
+  {
+   "mood": "reflective",
+   "say": "Mansa Musa's journey leaves two lessons. Neither is about getting rich quick, and this is history, not financial advice.",
+   "find": [
+    {
+     "q": "hourglass sand time",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "First, money is only worth what is scarce. When Cairo filled with gold, every piece bought a little less. The same thing happens whenever any kind of money floods an economy faster than goods and work can grow. Economists call it inflation. So when prices rise, one honest question to ask is this. Has more money appeared? And notice who gets hurt. Anyone in Cairo who had saved in gold found that their savings bought less silver. When money gets cheaper, savers lose first.",
+   "find": [
+    {
+     "q": "Catalan Atlas Mansa Musa",
+     "kind": "commons"
+    },
+    {
+     "q": "coins stack",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Second, a pile is not a fortune. Musa ran short of money far from home, with more gold than anyone had seen. Mali's real wealth was never the gold in a caravan. It was the system behind it: the trade routes, the salt, the taxes, the cities. The flow, not the pile. Musa seemed to understand part of this. He spent his gold, but he also put it into scholars, mosques, and a city that kept drawing traders and students long after he was gone. For your own money, the same rule holds. What comes in every month, and what you keep, matters more than one big moment of spending.",
+   "find": [
+    {
+     "q": "river flowing",
+     "kind": "video"
+    },
+    {
+     "q": "Timbuktu engraving",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Next, a story about a man who believed he could make a country rich with paper. In seventeen twenty, his scheme made fortunes overnight in Paris, then ruined many of them. It's the story of John Law and the Mississippi Bubble, and it is coming next on this channel. Subscribe so you don't miss it. And tell me in the comments: if you had Musa's gold, what would you spend, and what would you keep?",
+   "find": [
+    {
+     "q": "Rue Quincampoix 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "candle quill",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}

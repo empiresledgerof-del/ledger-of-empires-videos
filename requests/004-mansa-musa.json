@@ -1,0 +1,331 @@
+{
+ "id": "004-mansa-musa",
+ "orient": "landscape",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "Mansa Musa Catalan Atlas",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_1",
+   "q": "David Roberts Cairo",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_2",
+   "q": "gold nugget",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "Catalan Atlas Cresques",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_1",
+   "q": "sand dunes desert",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "Arabic manuscript 14th century",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_1",
+   "q": "old book candle",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "Ludolf Bakhuizen ships",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_1",
+   "q": "ocean waves storm",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "Willem van de Velde storm",
+   "kind": "commons"
+  },
+  {
+   "name": "s5_1",
+   "q": "stormy sea waves",
+   "kind": "video"
+  },
+  {
+   "name": "s6_0",
+   "q": "Aivazovsky ship storm",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_1",
+   "q": "sea horizon sunset",
+   "kind": "video"
+  },
+  {
+   "name": "s7_0",
+   "q": "Mansa Musa",
+   "kind": "commons"
+  },
+  {
+   "name": "s7_1",
+   "q": "candle flame dark",
+   "kind": "video"
+  },
+  {
+   "name": "s8_0",
+   "q": "Mali Empire map",
+   "kind": "commons"
+  },
+  {
+   "name": "s8_1",
+   "q": "gold dust",
+   "kind": "video"
+  },
+  {
+   "name": "s10_0",
+   "q": "Niger river Barth",
+   "kind": "commons"
+  },
+  {
+   "name": "s10_1",
+   "q": "West Africa map 1700",
+   "kind": "commons"
+  },
+  {
+   "name": "s11_0",
+   "q": "camel caravan desert",
+   "kind": "video"
+  },
+  {
+   "name": "s11_1",
+   "q": "salt crystals",
+   "kind": "video"
+  },
+  {
+   "name": "s12_0",
+   "q": "Sahara caravan engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s12_1",
+   "q": "camels desert sunset",
+   "kind": "video"
+  },
+  {
+   "name": "s13_0",
+   "q": "Timbuktu Caillie",
+   "kind": "commons"
+  },
+  {
+   "name": "s13_1",
+   "q": "old scale balance",
+   "kind": "video"
+  },
+  {
+   "name": "s14_0",
+   "q": "Hajj caravan engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s14_1",
+   "q": "desert caravan",
+   "kind": "video"
+  },
+  {
+   "name": "s15_0",
+   "q": "caravan desert painting",
+   "kind": "commons"
+  },
+  {
+   "name": "s15_1",
+   "q": "camels walking sand",
+   "kind": "video"
+  },
+  {
+   "name": "s17_0",
+   "q": "David Roberts Cairo 1839",
+   "kind": "commons"
+  },
+  {
+   "name": "s17_1",
+   "q": "Pyramids of Giza David Roberts",
+   "kind": "commons"
+  },
+  {
+   "name": "s18_0",
+   "q": "Citadel Cairo David Roberts",
+   "kind": "commons"
+  },
+  {
+   "name": "s18_1",
+   "q": "candle flame",
+   "kind": "video"
+  },
+  {
+   "name": "s19_0",
+   "q": "Cairo bazaar David Roberts",
+   "kind": "commons"
+  },
+  {
+   "name": "s19_1",
+   "q": "gold coins pouring",
+   "kind": "video"
+  },
+  {
+   "name": "s20_0",
+   "q": "gold nugget macro",
+   "kind": "video"
+  },
+  {
+   "name": "s21_0",
+   "q": "Mamluk dinar",
+   "kind": "commons"
+  },
+  {
+   "name": "s21_1",
+   "q": "Mamluk dirham",
+   "kind": "commons"
+  },
+  {
+   "name": "s22_0",
+   "q": "hourglass",
+   "kind": "video"
+  },
+  {
+   "name": "s23_0",
+   "q": "gold bars",
+   "kind": "video"
+  },
+  {
+   "name": "s23_1",
+   "q": "Mosque of Sultan Hassan David Roberts",
+   "kind": "commons"
+  },
+  {
+   "name": "s24_0",
+   "q": "Cairo 1800s engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s24_1",
+   "q": "river nile sunset",
+   "kind": "video"
+  },
+  {
+   "name": "s26_0",
+   "q": "desert wind sand",
+   "kind": "video"
+  },
+  {
+   "name": "s26_1",
+   "q": "Mansa Musa Catalan Atlas detail",
+   "kind": "commons"
+  },
+  {
+   "name": "s27_0",
+   "q": "quill writing",
+   "kind": "video"
+  },
+  {
+   "name": "s27_1",
+   "q": "medieval money lender",
+   "kind": "commons"
+  },
+  {
+   "name": "s28_0",
+   "q": "empty purse coins",
+   "kind": "video"
+  },
+  {
+   "name": "s29_0",
+   "q": "Timbuktu Heinrich Barth",
+   "kind": "commons"
+  },
+  {
+   "name": "s29_1",
+   "q": "old books library",
+   "kind": "video"
+  },
+  {
+   "name": "s30_0",
+   "q": "Djingareyber mosque Timbuktu",
+   "kind": "commons"
+  },
+  {
+   "name": "s30_1",
+   "q": "Timbuktu mosque 1905",
+   "kind": "commons"
+  },
+  {
+   "name": "s31_0",
+   "q": "Catalan Atlas sheet",
+   "kind": "commons"
+  },
+  {
+   "name": "s31_1",
+   "q": "Catalan Atlas Africa",
+   "kind": "commons"
+  },
+  {
+   "name": "s32_0",
+   "q": "gold treasure",
+   "kind": "video"
+  },
+  {
+   "name": "s32_1",
+   "q": "Mansa Musa portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s33_0",
+   "q": "Gao tomb of Askia",
+   "kind": "commons"
+  },
+  {
+   "name": "s33_1",
+   "q": "sand ruins desert",
+   "kind": "video"
+  },
+  {
+   "name": "s35_0",
+   "q": "hourglass sand time",
+   "kind": "video"
+  },
+  {
+   "name": "s36_0",
+   "q": "Catalan Atlas Mansa Musa",
+   "kind": "commons"
+  },
+  {
+   "name": "s36_1",
+   "q": "coins stack",
+   "kind": "video"
+  },
+  {
+   "name": "s37_0",
+   "q": "river flowing",
+   "kind": "video"
+  },
+  {
+   "name": "s37_1",
+   "q": "Timbuktu engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s38_0",
+   "q": "Rue Quincampoix 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s38_1",
+   "q": "candle quill",
+   "kind": "video"
+  }
+ ]
+}
