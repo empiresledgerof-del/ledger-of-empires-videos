@@ -39,6 +39,9 @@ status "draft" in state.json so the next run can use it), then report.
 2. `bash engine/setup.sh` (Kokoro voice model + pronunciation data, data only). `pip install --break-system-packages librosa cairosvg` only if a step needs them.
 3. Read `state.json`, `channel/strategy.md`, `channel/content_plan.md`, `channel/thumbnail_playbook.md`, `channel/learnings.md`,
    last 14 rows of `channel/performance.csv`, and the newest file in `channel/research/` if any. Reset `posts_this_month` if the month changed.
+4. Missed-run check (owner's standing rule): compare state.json with the timetable for the last 7 days. If a posting day has
+   no video because a run was missed (e.g. usage limit), make that video too tonight, FIRST if its slot is still in the future
+   (otherwise schedule it for the next free slot), then do tonight's own job. Say so in the report.
 
 ### 1. Analyse (vidIQ + Metricool)
 - Mon/Thu/Sat runs: `vidiq_channel_analytics` channelId `UCguw0CrIGs24JV6T6Frfxuw`, dimensions ["video"], metrics
