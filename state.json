@@ -7,13 +7,13 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [],
  "next_music_index": 0,
  "posts_this_month": {
   "month": "2026-12",
-  "count": 4,
-  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run)"
+  "count": 5,
+  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run); 004 long (7 Dec 00:30)"
  },
  "vidiq_credits_used": {
   "month": "2026-11",
@@ -236,6 +236,29 @@
     "growth-decay-density-time.mp3",
     "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
     "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3"
+   ]
+  },
+  {
+   "id": "004-mansa-musa",
+   "format": "long",
+   "series": "How ... Got Rich",
+   "pillar": "great-fortunes",
+   "voice": "bm_lewis",
+   "speed": 0.95,
+   "length_s": 542.5,
+   "slot_pkt": "2026-12-07T00:30",
+   "slot": "B",
+   "metricool_post_id": 454828209,
+   "cloudinary": "ledger-of-empires/004-mansa-musa",
+   "thumb": "thumb_1 TOO MUCH GOLD",
+   "status": "scheduled",
+   "note": "Slot B (Mon 00:30 = Sun 2:30 PM New York); next long = 005 Mississippi Bubble / John Law (named in outro)",
+   "music": [
+    "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
+    "growth-decay-density-time.mp3",
+    "lament-of-the-ancients-asher-fulero.mp3",
+    "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3",
+    "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
    ]
   }
  ]
