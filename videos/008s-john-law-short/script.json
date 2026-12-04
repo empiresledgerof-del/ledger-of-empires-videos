@@ -4,7 +4,7 @@
  "series": "mini-story",
  "pillar": "bubbles-crashes",
  "related_long": null,
- "title": "Sentenced to Death, Then He Ran France's Money",
+ "title": "John Law: Sentenced to Death, Then Ran France",
  "voice": "am_michael",
  "speed": 1.0,
  "hook_style": "paradox",
@@ -22,6 +22,9 @@
      "q": "John Law of Lauriston portrait",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s0_0.jpg#pan=in"
    ]
   },
   {
@@ -36,6 +39,9 @@
      "q": "sword",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s1_0.jpg#pan=right"
    ]
   },
   {
@@ -50,6 +56,9 @@
      "q": "candle dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s2_0.jpg#pan=in"
    ]
   },
   {
@@ -64,6 +73,10 @@
      "q": "Rue Quincampoix 1720",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s3_0.jpg#pan=left",
+    "s3_1.jpg#pan=in"
    ]
   },
   {
@@ -78,6 +91,10 @@
      "q": "gold coins",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s3_1.jpg#pan=up",
+    "s5_0.jpg#pan=left"
    ]
   },
   {
@@ -92,6 +109,10 @@
      "q": "Canaletto Venice",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s5_0.jpg#pan=in",
+    "s5_1.jpg#pan=left"
    ]
   },
   {
@@ -102,6 +123,10 @@
      "q": "hourglass",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s0_0.jpg#pan=out",
+    "s6_0.mp4@1"
    ]
   }
  ],
@@ -117,5 +142,36 @@
   "money lessons",
   "shorts"
  ],
- "first_comment": "Would you trust one person to print the money AND sell the shares? 🤔👇 (History lesson, not financial advice.)"
+ "first_comment": "Would you trust one person to print the money AND sell the shares? 🤔👇 (History lesson, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "s0_0.jpg",
+   "lines": [
+    "SENTENCED",
+    "TO DEATH.",
+    "THEN HE RAN",
+    "FRANCE'S MONEY"
+   ],
+   "accent": 3
+  }
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "1694 duel in London (Bloomsbury Square), killed Edward 'Beau' Wilson": "Wikipedia John Law (economist); The Scotsman 'The Edinburgh gambler and murderer who bankrupted France'; 64 Parishes (sentenced to death for killing a man in a duel)",
+  "found guilty of murder, sentenced to death": "Wikipedia; 64 Parishes; Scotsman (guilty of murder at the Old Bailey)",
+  "escaped prison and fled abroad (Amsterdam)": "Wikipedia (escaped to Amsterdam); Scotsman (broke out, ship to Amsterdam); 64 Parishes (escaped King's Bench prison)",
+  "in Paris sold paper money and Mississippi Company shares": "Wikipedia; Mississippi History Now (MDAH) 'John Law and the Mississippi Bubble'; Britannica",
+  "a share went from about 500 livres to 10,000 in one year (1719)": "MDAH (about 500 at start of 1719, 10,000 by Dec 1719); Scotsman (500 -> 10,000 in 1719, later 18,000); Britannica (500 -> 18,000 peak, not used)",
+  "by 1720 he ran France's finances (Controller General, 5 Jan 1720)": "Wikipedia; MDAH (January 1720); Scotsman (1720)",
+  "it crashed (1720) and he fled France (Dec 1720)": "Wikipedia; Britannica (fled December 1720); 64 Parishes (fled by late December 1720); MDAH (shares 2,000 by Sept, 1,000 by Dec 1720)",
+  "died poor in Venice (1729)": "Wikipedia ('died poor in 1729', Venice); Scotsman ('died a poor man in Venice in 1729'); 64 Parishes (died in Venice 21 March 1729)",
+  "CUT: peak 18,000 livres, diamond legend, disguise legend": "sources differ or legend"
+ },
+ "sources": [
+  "Wikipedia: John Law (economist)",
+  "The Scotsman: The Edinburgh gambler and murderer who bankrupted France",
+  "64 Parishes (Louisiana Endowment for the Humanities): John Law",
+  "Mississippi History Now (MDAH): John Law and the Mississippi Bubble, 1718-1720",
+  "Encyclopaedia Britannica: Mississippi Bubble"
+ ]
 }

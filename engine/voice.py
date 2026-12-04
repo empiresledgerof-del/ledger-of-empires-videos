@@ -50,7 +50,7 @@ CUSTOM.update({
 CUSTOM.update({
     "Chernow": "ʧˈɜɹnˌO", "Davison": "dˈAvɪsən", "Eliza": "əlˈIzə", "Hewitt": "hjˈuɪt", "Maurice": "mˈɔɹɪs",
     "McClure": "məklˈʊɹ", "Aislabie": "ˈAzləbi", "Harley": "hˈɑɹli", "Odlyzko": "ˌOdlˈɪʒkO",
-    "Paul": "pˈɔl", "Walpole": "wˈɔlpˌOl", "Hogarth": "hˈOɡɑɹθ", "who'll": "hˈul", "Richford": "ɹˈɪʧfɚd", "Tarbell": "tˈɑɹbəl", "Tuttle": "tˈʌtᵊl", "multiplied": "mˈʌltəplˌId",
+    "Paul": "pˈɔl", "Walpole": "wˈɔlpˌOl", "Hogarth": "hˈOɡɑɹθ", "who'll": "hˈul", "Richford": "ɹˈɪʧfɚd", "Tarbell": "tˈɑɹbəl", "Tuttle": "tˈʌtᵊl", "multiplied": "mˈʌltəplˌId", "livres": "lˈivɹəz", "Bambuk": "bˈæmbʊk", "Djinguereber": "ʤˌɪŋɡəɹˈAbɚ", "Mamluk": "mˈæmluk", "Niger": "nˈIʤɚ", "Sundiata": "sˌʊndiˈɑtə", "Taghaza": "təɡˈɑzə", "Umari": "ʊmˈɑɹi", "mithqal": "mˈɪθkɑl", "al": "ˈæl", "Al": "ˈæl", "mapmaker": "mˈæpmˌAkɚ",
 })
 
 LETTERS = {c: p for c, p in zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", [
