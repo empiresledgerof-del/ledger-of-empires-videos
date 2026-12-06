@@ -12,13 +12,13 @@
  "next_music_index": 0,
  "posts_this_month": {
   "month": "2026-12",
-  "count": 5,
-  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run); 004 long (7 Dec 00:30)"
+  "count": 6,
+  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run); 004 long (7 Dec 00:30); 009s (9 Dec 02:00)"
  },
  "vidiq_credits_used": {
   "month": "2026-11",
-  "count": 60,
-  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call; 5 used 30 Nov (channel_analytics by video), balance 115 before that call; 5 used 2 Dec (keyword_research mississippi bubble), balance 110 before that call; credits reset 19 Dec; 5 used 3 Dec (channel_analytics by video), balance 105 before that call; 5 Dec: 5 used by research agent (outliers), 5 used (channel_analytics by video), balance 95 before that call, 90 after"
+  "count": 65,
+  "note": "balance showed 140 before this run (10 used during setup); 5 used 23 Nov; 5 used 25 Nov (keyword_research south sea bubble); 5 used 26 Nov (channel_analytics by video); balance 130 before that call; 5 used 27 Nov (keyword_research mansa musa), balance 125 before that call; 5 used 28 Nov (channel_analytics by video), balance 120 before that call; 5 used 30 Nov (channel_analytics by video), balance 115 before that call; 5 used 2 Dec (keyword_research mississippi bubble), balance 110 before that call; credits reset 19 Dec; 5 used 3 Dec (channel_analytics by video), balance 105 before that call; 5 Dec: 5 used by research agent (outliers), 5 used (channel_analytics by video), balance 95 before that call, 90 after; 7 Dec: 5 used (channel_analytics by video), balance 90 before, 85 after"
  },
  "videos": [
   {
@@ -259,6 +259,27 @@
     "lament-of-the-ancients-asher-fulero.mp3",
     "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3",
     "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
+   ]
+  },
+  {
+   "id": "009s-mansa-musa-short",
+   "format": "short",
+   "series": "trailer",
+   "pillar": "great-fortunes",
+   "related": "004-mansa-musa",
+   "voice": "bm_lewis",
+   "hook_style": "number-shock",
+   "length_s": 32.1,
+   "slot_pkt": "2026-12-09T02:00",
+   "slot": "B",
+   "metricool_post_id": 456810827,
+   "cloudinary": "ledger-of-empires/009s-mansa-musa-short",
+   "thumb": "thumb_1 HE MADE GOLD CHEAP",
+   "status": "scheduled",
+   "music": [
+    "growth-decay-density-time.mp3",
+    "lament-of-the-ancients-asher-fulero.mp3",
+    "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3"
    ]
   }
  ]

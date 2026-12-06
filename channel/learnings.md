@@ -1,5 +1,11 @@
 # Learnings (newest first)
 
+## 2026-12-07 - Mon run
+- vidIQ (YouTube real numbers, 9 Nov-6 Dec): ZuU9_SPLSTQ = 251 views, 65 engaged, 22 s = 81.9% viewed, 3 likes, 1 subscriber (by length and live date: 006s Thomas Guy, contrast hook, live 3 Dec). First subscriber of the channel and the best % viewed so far. X2PJO3snEe8 = 97 views, 10 s = 36.7% (007s South Sea loans, "you won't believe" hook, live 5 Dec): the weakest retention so far. 008s and 004 long not in the data yet. Metricool: 243 channel views on 3 Dec, +1 subscriber.
+- Hook styles so far (one Short each, not yet a pattern): contrast 82%, age-habit 70%, question 69%, paradox 59%, quote 53%, number shock 48%, "you won't believe" 37%. A two-person/two-outcome contrast in sentence one held viewers best; "you won't believe" lost them. 009s tests number shock again (fortune pillar, with a twist ending).
+- 009s = Mansa Musa trailer (number-shock hook "ONE KING MADE GOLD CHEAP FOR 12 YEARS"), Slot B Wed 9 Dec 02:00. Reused 004 stock from the release (r_* copies).
+- Review agent (009s): facts all passed; it flagged that the Short thumbnail text covered the king's face (Short thumbs put text in the top third). Fix: put a portrait under a dark blurred band (pad the top ~35%) so the face sits below the text. Check this on every Short thumb with a face near the top.
+
 ## 2026-12-05 - Sat run (week 3 report)
 - Missed run: the Fri 4 Dec run never happened (no commit that night). Caught up tonight: 008s John Law mini-story (paradox hook, am_michael) for Sat 16:00 (Slot A), then the long video.
 - vidIQ (YouTube real numbers, 7 Nov-4 Dec): new row 9Fqcvtwm6RU = 315 views, 60 engaged, 18 s = 68.5% (005s Newton question hook, live 2 Dec; Metricool shows +304 views on 1 Dec US time). 004s now 649 (14 likes), 001s 1,092, 002s 330, 003s 133. Long videos 001 = 4, 002 = 2, 003 = 1 view. Still 0 subscribers. 006s/007s not in the data yet.
