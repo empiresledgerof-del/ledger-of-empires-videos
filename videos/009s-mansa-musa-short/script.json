@@ -1,0 +1,99 @@
+{
+ "id": "009s-mansa-musa-short",
+ "format": "short",
+ "series": "trailer",
+ "pillar": "great-fortunes",
+ "related_long": "004-mansa-musa",
+ "title": "Mansa Musa Made Gold Cheap for 12 Years",
+ "voice": "bm_lewis",
+ "speed": 1.0,
+ "hook_style": "number-shock",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "ONE KING MADE GOLD CHEAP FOR 12 YEARS",
+   "say": "This king gave away so much gold, its price in Cairo stayed down for twelve years.",
+   "shots": [
+    "r_musa.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Mansa Musa of Mali reached Cairo in thirteen twenty-four, on his way to Mecca.",
+   "shots": [
+    "r_camels.mp4@1",
+    "r_cairo.jpg#pan=up"
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "He showered gold on the Sultan's treasury and officials.",
+   "shots": [
+    "r_bazaar.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "Before, a measure of gold never fell below twenty-five silver dirhams. After him, twenty-two or less.",
+   "shots": [
+    "r_dinar.jpg#pan=in",
+    "r_dirham.jpg#pan=out"
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "Then the twist. On the way home, he ran short of money, and borrowed from Cairo's merchants.",
+   "shots": [
+    "r_citadel.jpg#pan=left",
+    "r_quill.mp4@1"
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "How does a king with that much gold run out of cash?",
+   "shots": [
+    "r_musa2.jpg#pan=out",
+    "r_hourglass.mp4@1"
+   ]
+  }
+ ],
+ "tags": [
+  "mansa musa",
+  "mali empire",
+  "richest man in history",
+  "gold",
+  "inflation",
+  "1324",
+  "cairo",
+  "financial history",
+  "history",
+  "money lessons",
+  "shorts"
+ ],
+ "first_comment": "How do YOU think the richest king of his age ran out of cash? 🤔👇 Full story in the long video on the channel. (History lesson, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "r_musa_thumb.jpg",
+   "lines": [
+    "HE MADE",
+    "GOLD",
+    "CHEAP"
+   ],
+   "accent": 1
+  }
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "Mansa Musa, ruler of Mali, in Cairo in 1324 on hajj to Mecca": "Britannica (Musa I of Mali); Wikipedia Mansa Musa; NatGeo Education; World History Encyclopedia (all checked for 004, reviewer-passed)",
+  "gave gold to the Sultan's treasury and to emirs and officials": "al-Umari trans. Levtzion & Hopkins via World History Commons and UH Digital History; Wikipedia",
+  "mithqal of gold never below 25 dirhams before, 22 or less after; about 12 years": "al-Umari (World History Commons; UH Digital History); Wikipedia; History.com & NatGeo (12 years); Britannica",
+  "ran short of money on the way home, borrowed from Cairo merchants": "Wikipedia (al-Umari, Ibn Khaldun: borrowed from merchants); World History Encyclopedia (left Cairo in debt)",
+  "dinar/dirham images are Mamluk coins (generic, not dated to 1324 in narration)": "Commons file titles (an-Nasir Faraj dinar, Qalawun dirham)"
+ },
+ "sources": [
+  "al-Umari, Masalik al-absar, trans. Levtzion & Hopkins, via World History Commons",
+  "Encyclopaedia Britannica: Musa I of Mali",
+  "World History Encyclopedia: Mansa Musa I",
+  "History.com: Mansa Musa"
+ ]
+}
