@@ -1,5 +1,11 @@
 # Learnings (newest first)
 
+## 2026-12-09 - Wed run
+- No vidIQ analytics today (Wed = topic check). Metricool (lags 1-2 days): channel views 280 on 5 Dec (008s John Law live), 106 on 4 Dec; nothing synced after 5 Dec yet; +1 subscriber total (3 Dec).
+- vidIQ keyword check for long video 6 (Medici Bank): "medici bank" ~21k searches/month, competition 30, overall 67 (-34%); "medici family" ~45k, comp 39 (-67%, top market PK); "history of banking" ~47k, comp 37; "medici" 182k but comp 62. Lead with "Medici Bank" (low competition); "history of banking" fits the description/tags.
+- 010s = first "mystery" hook (Mansa Musa's predecessor sailed into the Atlantic with 2,000 ships and never came back), a mini-story from 004 that was not used in 009s. Ends on an open question (real voyage or a good story?). Compare with contrast (82%) after 7 days.
+- Review agent: PASS; it suggested attributing a legend in the very first sentence ("Mansa Musa said...") instead of 7 s later, and moving the biggest number off a near-black storm clip. Applied both. Lesson: in Shorts, the hook frame needs the strongest picture, and a single-source story must be attributed in sentence one.
+
 ## 2026-12-07 - Mon run
 - vidIQ (YouTube real numbers, 9 Nov-6 Dec): ZuU9_SPLSTQ = 251 views, 65 engaged, 22 s = 81.9% viewed, 3 likes, 1 subscriber (by length and live date: 006s Thomas Guy, contrast hook, live 3 Dec). First subscriber of the channel and the best % viewed so far. X2PJO3snEe8 = 97 views, 10 s = 36.7% (007s South Sea loans, "you won't believe" hook, live 5 Dec): the weakest retention so far. 008s and 004 long not in the data yet. Metricool: 243 channel views on 3 Dec, +1 subscriber.
 - Hook styles so far (one Short each, not yet a pattern): contrast 82%, age-habit 70%, question 69%, paradox 59%, quote 53%, number shock 48%, "you won't believe" 37%. A two-person/two-outcome contrast in sentence one held viewers best; "you won't believe" lost them. 009s tests number shock again (fortune pillar, with a twist ending).
