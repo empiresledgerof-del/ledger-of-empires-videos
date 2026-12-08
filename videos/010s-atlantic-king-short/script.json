@@ -1,0 +1,98 @@
+{
+ "id": "010s-atlantic-king-short",
+ "format": "short",
+ "series": "mini-story",
+ "pillar": "great-fortunes",
+ "related_long": "004-mansa-musa",
+ "title": "Before Mansa Musa, a King Sailed Into the Atlantic",
+ "voice": "bm_lewis",
+ "speed": 1.0,
+ "hook_style": "mystery",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "A KING SAILED WEST. HE NEVER CAME BACK.",
+   "say": "Mansa Musa said the king before him sailed into the Atlantic with two thousand ships. He never came back.",
+   "shots": [
+    "r_aivazovsky.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "He told the story in Cairo, in thirteen twenty-four.",
+   "shots": [
+    "r_musa.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "First, the old king sent hundreds of ships west, to find the end of the ocean.",
+   "shots": [
+    "r_bakhuizen.jpg#pan=right",
+    "r_velde.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "One came back. Its captain spoke of a river in the middle of the sea.",
+   "shots": [
+    "r_storm.mp4@8",
+    "r_aivazovsky.jpg#pan=left"
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "So the king sailed himself, and left Musa in charge.",
+   "shots": [
+    "r_horizon.mp4@1",
+    "r_musa2.jpg#pan=up"
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Our only source is Musa himself. So did a king really sail off the map, or is it just a good story?",
+   "shots": [
+    "r_manuscript.jpg#pan=up",
+    "r_candle.mp4@1"
+   ]
+  }
+ ],
+ "tags": [
+  "mansa musa",
+  "mali empire",
+  "abu bakr ii",
+  "atlantic voyage",
+  "african history",
+  "medieval history",
+  "al-umari",
+  "history mystery",
+  "money history",
+  "shorts"
+ ],
+ "first_comment": "Real voyage or a convenient story? What do you think happened to Mali's lost king? 👇 Full Mansa Musa story in the long video on the channel. (History, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "r_aivazovsky.jpg",
+   "lines": [
+    "HE NEVER",
+    "CAME",
+    "BACK"
+   ],
+   "accent": 0,
+   "focus": "center"
+  }
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "Musa's predecessor sent 200 ships of men + 200 of supplies west (= 'hundreds'), told not to return until they reached the ocean's end": "Wikipedia 'Atlantic voyage of the predecessor of Mansa Musa' (al-Umari quote); Big Think (200 ships); al-Umari trans. Levtzion & Hopkins (checked for 004, reviewer-passed)",
+  "only one ship returned; captain spoke of a river with a powerful current in the open sea": "Wikipedia (al-Umari quote); Big Think",
+  "king then went himself with 2,000 ships (1,000 men + 1,000 supplies), left Musa as deputy, never returned": "Wikipedia (al-Umari: 'left me to deputize for him'); Big Think ('2,000 ships', 'never to be seen or heard from again')",
+  "Musa told the story in Cairo (1324, to Ibn Amir Hajib, recorded by al-Umari)": "Wikipedia; Big Think",
+  "only source is Musa's own account via al-Umari": "Wikipedia ('the only known account of this voyage'); Big Think (historians reject crossing)"
+ },
+ "sources": [
+  "al-Umari, Masalik al-absar, trans. Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History",
+  "Wikipedia: Atlantic voyage of the predecessor of Mansa Musa",
+  "Big Think: Mansa Musa and the Atlantic voyage"
+ ]
+}
