@@ -1,0 +1,149 @@
+{
+ "id": "011s-kublai-paper-money",
+ "format": "short",
+ "series": "mini-story",
+ "pillar": "empire-money",
+ "related_long": null,
+ "title": "Marco Polo Saw an Emperor Make Money From Bark",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "hook_style": "origin-reveal",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "MONEY MADE FROM TREE BARK",
+   "say": "Marco Polo saw an emperor make money out of tree bark.",
+   "find": [
+    {
+     "q": "Zhiyuan tongxing baochao",
+     "kind": "commons"
+    },
+    {
+     "q": "Yuan dynasty banknote",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "In Kublai Khan's China, workers pressed the inner bark of mulberry trees into paper.",
+   "find": [
+    {
+     "q": "Kublai Khan portrait",
+     "kind": "commons"
+    },
+    {
+     "q": "tree bark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Each note got the Khan's seal, in red.",
+   "find": [
+    {
+     "q": "Yuan dynasty paper money plate",
+     "kind": "commons"
+    },
+    {
+     "q": "wax seal stamp",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Forging one meant death. And nobody dared refuse it.",
+   "find": [
+    {
+     "q": "Livre des merveilles Grand Khan",
+     "kind": "commons"
+    },
+    {
+     "q": "candle flame dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "Merchants arrived with gold and pearls. The Khan paid them in paper.",
+   "find": [
+    {
+     "q": "Marco Polo caravan Catalan Atlas",
+     "kind": "commons"
+    },
+    {
+     "q": "pearls",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "Polo called it the secret of alchemy.",
+   "find": [
+    {
+     "q": "Marco Polo portrait",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Later rulers printed too much, and the notes lost their value. Money was never the paper. It was trust.",
+   "find": [
+    {
+     "q": "Jiaochao",
+     "kind": "commons"
+    },
+    {
+     "q": "hourglass",
+     "kind": "video"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "marco polo",
+  "kublai khan",
+  "paper money",
+  "history of money",
+  "yuan dynasty",
+  "inflation",
+  "money history",
+  "medieval china",
+  "financial history",
+  "shorts"
+ ],
+ "first_comment": "Would you have traded your gold for the Khan's paper? 🤔👇 (History lesson, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "s0_0.jpg",
+   "lines": [
+    "MONEY",
+    "FROM",
+    "TREE BARK"
+   ],
+   "accent": 2
+  }
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "Marco Polo described Kublai Khan's paper money made from the inner bark (bast) of the mulberry tree": "Oxford History of Science Museum 'Printing and the state: the first paper money' (Yule translation quote); FEE 'Marco Polo on Money' (quote); Bundesbank 'The secret of the alchemists'",
+  "notes stamped with the Khan's seal smeared with vermilion (red)": "Oxford HSM (quote); FEE (quote)",
+  "forging punished with death": "Oxford HSM ('Any one forging it would be punished with death'); FEE (same quote)",
+  "nobody dared refuse it on pain of death": "historyofinformation.com (Yule 1903 quote); FEE (same quote)",
+  "merchants bringing gold, silver, gems and pearls were paid in paper": "historyofinformation.com (Yule quote); FEE (sell only to the emperor, paid in paper)",
+  "Polo: the Khan has the secret of alchemy": "Oxford HSM; FEE; Bundesbank",
+  "later Yuan rulers over-issued paper money, causing inflation / loss of value": "Bundesbank ('successors over-issued paper money, which caused inflation'); CEPR VoxEU Guan, Palma & Wu 'The rise and fall of paper money in Yuan China, 1260-1368'"
+ },
+ "sources": [
+  "Marco Polo, trans. Henry Yule (1903), Book 2 ch. 18",
+  "History of Science Museum, Oxford: Printing and the state: the first paper money",
+  "Deutsche Bundesbank: The secret of the alchemists - Paper money, a Chinese innovation",
+  "FEE: Marco Polo on Money",
+  "CEPR VoxEU: The rise and fall of paper money in Yuan China, 1260-1368"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "011s-kublai-paper-money",
+ "orient": "portrait",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "Zhiyuan tongxing baochao",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_1",
+   "q": "Yuan dynasty banknote",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_0",
+   "q": "Kublai Khan portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_1",
+   "q": "tree bark",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "Yuan dynasty paper money plate",
+   "kind": "commons"
+  },
+  {
+   "name": "s2_1",
+   "q": "wax seal stamp",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "Livre des merveilles Grand Khan",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_1",
+   "q": "candle flame dark",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "Marco Polo caravan Catalan Atlas",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_1",
+   "q": "pearls",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "Marco Polo portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_0",
+   "q": "Jiaochao",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_1",
+   "q": "hourglass",
+   "kind": "video"
+  }
+ ]
+}
