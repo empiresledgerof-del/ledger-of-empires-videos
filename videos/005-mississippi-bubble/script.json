@@ -13,7 +13,7 @@
    "say": "Paris, the summer of seventeen twenty. A crowd pushes toward the doors of the Royal Bank. They are all holding paper money, and they all want the same thing: real coins, before it's too late. In the crush, people die. A year earlier, that same paper had made them rich. The man who printed it was a Scottish gambler, once sentenced to death for murder.",
    "find": [
     {
-     "q": "John Law portrait",
+     "q": "Casimir Balthazar",
      "kind": "commons"
     },
     {
@@ -21,11 +21,16 @@
      "kind": "commons"
     },
     {
-     "q": "crowd silhouette dark",
-     "kind": "video"
+     "q": "Law system 1720 caricature",
+     "kind": "commons"
     }
    ],
-   "hook": "PAPER WEALTH"
+   "hook": "PAPER WEALTH",
+   "shots": [
+    "s0_0.jpg",
+    "s0_1.jpg",
+    "s0_2.mp4@1"
+   ]
   },
   {
    "mood": "mystery",
@@ -39,6 +44,10 @@
      "q": "Banque Royale billet",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s1_0.png",
+    "s1_1.jpg"
    ]
   },
   {
@@ -57,9 +66,13 @@
      "kind": "commons"
     },
     {
-     "q": "goldsmith workshop engraving",
+     "q": "goldsmith 17th century",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s3_0.jpg",
+    "s3_1.jpg"
    ]
   },
   {
@@ -74,6 +87,10 @@
      "q": "candle flame dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s4_0.jpg",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -88,6 +105,9 @@
      "q": "Amsterdam Dam square 1700",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s5_1.jpg"
    ]
   },
   {
@@ -99,9 +119,13 @@
      "kind": "video"
     },
     {
-     "q": "Money and Trade Considered",
-     "kind": "commons"
+     "q": "parchment scroll",
+     "kind": "video"
     }
+   ],
+   "shots": [
+    "s6_0.mp4@1",
+    "s6_1.jpg"
    ]
   },
   {
@@ -120,9 +144,13 @@
      "kind": "commons"
     },
     {
-     "q": "Versailles 1700 painting",
+     "q": "Louis XIV funeral",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s8_0.jpg",
+    "s8_1.jpg"
    ]
   },
   {
@@ -140,7 +168,10 @@
     "suffix": " billion livres",
     "label": "France's debt in 1715",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s9_0.jpg"
+   ]
   },
   {
    "mood": "mystery",
@@ -151,9 +182,13 @@
      "kind": "commons"
     },
     {
-     "q": "old paper",
+     "q": "wax seal letter",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s10_0.jpg",
+    "s10_1.mp4@1"
    ]
   },
   {
@@ -165,9 +200,13 @@
      "kind": "commons"
     },
     {
-     "q": "Mississippi river 1720 map",
+     "q": "Louisiana 1720 map",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s11_0.jpg",
+    "s11_1.jpg"
    ]
   },
   {
@@ -183,9 +222,14 @@
      "kind": "commons"
     },
     {
-     "q": "swamp river mist",
+     "q": "swamp",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s12_0.jpg",
+    "s12_1.jpg",
+    "s12_2.mp4@1"
    ]
   },
   {
@@ -196,6 +240,9 @@
      "q": "hourglass",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s13_0.mp4@1"
    ]
   },
   {
@@ -217,6 +264,10 @@
      "q": "Banque Royale billet",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s15_0.jpg",
+    "s15_1.jpg"
    ]
   },
   {
@@ -224,8 +275,8 @@
    "say": "And the price went up. And up. At the start of seventeen nineteen, a share cost about five hundred livres. By December, it cost about ten thousand. Twenty times more, in one year.",
    "find": [
     {
-     "q": "coins falling slow motion",
-     "kind": "video"
+     "q": "Louis d'or 1720",
+     "kind": "commons"
     }
    ],
    "stat": {
@@ -234,7 +285,10 @@
     "suffix": " livres",
     "label": "one share, December 1719 (from about 500)",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s16_0.mp4@1"
+   ]
   },
   {
    "mood": "triumph",
@@ -252,6 +306,11 @@
      "q": "Tafereel der dwaasheid",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s17_0.jpg",
+    "s17_1.jpg",
+    "s17_2.jpg"
    ]
   },
   {
@@ -259,13 +318,17 @@
    "say": "But where did all the money for these shares come from? Here is the trap. Law's bank printed it. The bank printed notes, people used them to buy shares, the shares went up, and the company sold even more. In about a year, the paper money in France grew at least tenfold. More and more of it had nothing behind it, no gold, no silver. Only trust.",
    "find": [
     {
-     "q": "printing old paper",
-     "kind": "video"
+     "q": "Law banknote 1720",
+     "kind": "commons"
     },
     {
      "q": "Banque Royale 1720",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s18_0.mp4@1",
+    "s18_1.jpg"
    ]
   },
   {
@@ -273,13 +336,17 @@
    "say": "In January seventeen twenty, Law was made Controller General of Finances. The gambler who had once fled a death sentence now ran the money of the kingdom of France. He had won. Or so it looked.",
    "find": [
     {
-     "q": "John Law Rigaud",
+     "q": "John Law Belle",
      "kind": "commons"
     },
     {
-     "q": "Palais Royal 1720",
+     "q": "Palais-Royal 18th century",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s19_0.jpg",
+    "s19_1.jpg"
    ]
   },
   {
@@ -294,8 +361,8 @@
    "say": "A few clever investors began to do the obvious thing. They sold their shares and asked for their profits in gold coin. Prices started to slip. And all that new paper started to push up the price of everything else. In January seventeen twenty, prices in France rose by about twenty-three percent in a single month.",
    "find": [
     {
-     "q": "gold coins old",
-     "kind": "video"
+     "q": "Louis XV ecu",
+     "kind": "commons"
     },
     {
      "q": "Mississippi bubble caricature",
@@ -308,7 +375,11 @@
     "suffix": "%",
     "label": "inflation in one month, January 1720",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s21_0.mp4@1",
+    "s21_1.jpg"
+   ]
   },
   {
    "mood": "tension",
@@ -322,6 +393,10 @@
      "q": "candle smoke dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s22_0.jpg",
+    "s22_1.mp4@1"
    ]
   },
   {
@@ -333,9 +408,13 @@
      "kind": "commons"
     },
     {
-     "q": "paper money old",
+     "q": "paper burning",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s23_0.jpg",
+    "s23_1.mp4@1"
    ]
   },
   {
@@ -350,6 +429,10 @@
      "q": "storm clouds dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s24_0.jpg",
+    "s24_1.mp4@1"
    ]
   },
   {
@@ -357,7 +440,7 @@
    "say": "That summer came the scene at the bank doors. Huge crowds pushed to swap their notes for coins, and people were crushed to death. By December seventeen twenty, a share was worth about one thousand livres, down from ten thousand.",
    "find": [
     {
-     "q": "Banque Royale rue Vivienne",
+     "q": "rue Vivienne",
      "kind": "commons"
     },
     {
@@ -371,7 +454,10 @@
     "suffix": " livres",
     "label": "one share, December 1720",
     "decimals": 0
-   }
+   },
+   "shots": [
+    "s25_1.mp4@1"
+   ]
   },
   {
    "mood": "lament",
@@ -385,6 +471,10 @@
      "q": "San Moise Venice",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s26_0.jpg",
+    "s26_1.jpg"
    ]
   },
   {
@@ -396,9 +486,13 @@
      "kind": "video"
     },
     {
-     "q": "Essai sur la nature du commerce",
-     "kind": "commons"
+     "q": "old letter writing",
+     "kind": "video"
     }
+   ],
+   "shots": [
+    "s27_0.mp4@1",
+    "s27_1.jpg"
    ]
   },
   {
@@ -409,6 +503,9 @@
      "q": "Hogarth South Sea scheme",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s28_0.jpg"
    ]
   },
   {
@@ -423,9 +520,12 @@
    "say": "So what can a scheme from three hundred years ago teach us? This is a history lesson, not financial advice. But three ideas still hold.",
    "find": [
     {
-     "q": "old book pages turning",
+     "q": "candle book dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s30_0.mp4@1"
    ]
   },
   {
@@ -437,9 +537,13 @@
      "kind": "commons"
     },
     {
-     "q": "wheat field",
+     "q": "wheat ears",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s31_0.jpg",
+    "s31_1.mp4@1"
    ]
   },
   {
@@ -451,9 +555,13 @@
      "kind": "commons"
     },
     {
-     "q": "river sunrise",
+     "q": "river mist morning",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s32_0.jpg",
+    "s32_1.mp4@1"
    ]
   },
   {
@@ -465,9 +573,13 @@
      "kind": "commons"
     },
     {
-     "q": "door closing old",
+     "q": "old wooden door",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s33_0.jpg",
+    "s33_1.mp4@1"
    ]
   },
   {
@@ -482,6 +594,10 @@
      "q": "candle quill",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s34_0.jpg",
+    "s34_1.mp4@1"
    ]
   }
  ]

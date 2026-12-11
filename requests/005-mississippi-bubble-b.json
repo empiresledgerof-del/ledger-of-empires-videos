@@ -1,0 +1,106 @@
+{
+ "id": "005-mississippi-bubble-b",
+ "orient": "landscape",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "Casimir Balthazar",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_2",
+   "q": "Law system 1720 caricature",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_1",
+   "q": "goldsmith 17th century",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_1",
+   "q": "parchment scroll",
+   "kind": "video"
+  },
+  {
+   "name": "s8_1",
+   "q": "Louis XIV funeral",
+   "kind": "commons"
+  },
+  {
+   "name": "s10_1",
+   "q": "wax seal letter",
+   "kind": "video"
+  },
+  {
+   "name": "s11_1",
+   "q": "Louisiana 1720 map",
+   "kind": "commons"
+  },
+  {
+   "name": "s12_2",
+   "q": "swamp",
+   "kind": "video"
+  },
+  {
+   "name": "s16_0",
+   "q": "Louis d'or 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s18_0",
+   "q": "Law banknote 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s19_0",
+   "q": "John Law Belle",
+   "kind": "commons"
+  },
+  {
+   "name": "s19_1",
+   "q": "Palais-Royal 18th century",
+   "kind": "commons"
+  },
+  {
+   "name": "s21_0",
+   "q": "Louis XV ecu",
+   "kind": "commons"
+  },
+  {
+   "name": "s23_1",
+   "q": "paper burning",
+   "kind": "video"
+  },
+  {
+   "name": "s25_0",
+   "q": "rue Vivienne",
+   "kind": "commons"
+  },
+  {
+   "name": "s27_1",
+   "q": "old letter writing",
+   "kind": "video"
+  },
+  {
+   "name": "s30_0",
+   "q": "candle book dark",
+   "kind": "video"
+  },
+  {
+   "name": "s31_1",
+   "q": "wheat ears",
+   "kind": "video"
+  },
+  {
+   "name": "s32_1",
+   "q": "river mist morning",
+   "kind": "video"
+  },
+  {
+   "name": "s33_1",
+   "q": "old wooden door",
+   "kind": "video"
+  }
+ ]
+}
