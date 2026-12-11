@@ -13,21 +13,31 @@
    "mood": "tension",
    "hook": "PARIS LOST. HE GOT RICH.",
    "say": "John Law's bubble ruined Paris. One Irish banker walked away rich.",
-   "find": []
+   "find": [],
+   "shots": [
+    "r_quin.jpg#pan=in"
+   ]
   },
   {
    "mood": "mystery",
    "say": "His name was Richard Cantillon. He bought Mississippi Company shares early,",
-   "find": []
+   "find": [],
+   "shots": [
+    "r_share.jpg#pan=up",
+    "r_note.jpg#pan=right"
+   ]
   },
   {
    "mood": "triumph",
    "say": "and sold them at far higher prices, before the crash.",
-   "find": []
+   "find": [],
+   "shots": [
+    "r_kermis.jpg#pan=in"
+   ]
   },
   {
    "mood": "tension",
-   "say": "Then, in seventeen thirty-four, his London house burned down. Everyone assumed he died inside.",
+   "say": "In seventeen thirty-four, his London house burned down. Everyone thought he died inside.",
    "find": [
     {
      "q": "fire flames dark",
@@ -37,6 +47,10 @@
      "q": "London 1730 engraving",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s3_0.mp4@1",
+    "r_burn.mp4@2"
    ]
   },
   {
@@ -47,11 +61,14 @@
      "q": "Old Bailey 18th century",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "r_hogarth.jpg#pan=right"
    ]
   },
   {
    "mood": "mystery",
-   "say": "But soon after, a stranger turned up in South America, carrying Cantillon's papers.",
+   "say": "But months later, a stranger turned up in South America with Cantillon's papers.",
    "find": [
     {
      "q": "Suriname map 1718",
@@ -61,16 +78,24 @@
      "q": "Backhuysen ship",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s5_0.jpg#pan=in",
+    "s5_1.jpg#pan=left"
    ]
   },
   {
    "mood": "reflective",
-   "say": "One biographer thinks he faked his own death. Did the man who beat the bubble also beat his own funeral?",
+   "say": "One biographer thinks he faked his death. Did the man who beat the bubble also beat his own funeral?",
    "find": [
     {
      "q": "candle quill",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "r_desk.mp4@1",
+    "r_write.mp4@1"
    ]
   }
  ],
@@ -97,5 +122,20 @@
    "accent": 1
   }
  ],
- "thumb_choice": 1
+ "thumb_choice": 1,
+ "facts_checked": {
+  "Law's bubble ruined many in Paris": "005 sources (MDAH, Winton, Britannica)",
+  "Richard Cantillon, Irish banker in Paris": "Britannica; History Ireland; Wikipedia",
+  "bought Mississippi shares early, sold at far higher prices before the crash": "History Ireland (bought early, sold at large profit before the collapse); Wikipedia (bought early, sold later at higher prices); Britannica (made a fortune)",
+  "1734 London house burned, assumed he died": "Wikipedia (May 1734, generally assumed he died in the fire); LOC blog; History Ireland (Albemarle Street fire)",
+  "servants tried for murder and acquitted": "LOC blog (several servants tried and acquitted); History Ireland (three former co-workers charged, acquitted)",
+  "soon after, a stranger (Chevalier de Louvigny) appeared in Suriname with Cantillon's papers": "LOC blog (soon after the fire, documents related to Cantillon); History Ireland (six months later, Dutch Surinam, several of Cantillon's papers); Wikipedia",
+  "biographer (Antoin Murphy) suggests he faked his death": "LOC blog (Murphy 1986); History Ireland; Wikipedia"
+ },
+ "sources": [
+  "Britannica: Richard Cantillon",
+  "History Ireland: Richard Cantillon, the father of economics",
+  "Library of Congress blog 'Inside Adams': The curious case of Cantillon (2024)",
+  "Wikipedia: Richard Cantillon"
+ ]
 }
