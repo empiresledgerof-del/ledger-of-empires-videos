@@ -15,13 +15,16 @@
    "say": "Marco Polo saw an emperor make money out of tree bark.",
    "find": [
     {
-     "q": "Zhiyuan tongxing baochao",
+     "q": "banknote printing plate 1287",
      "kind": "commons"
     },
     {
      "q": "Yuan dynasty banknote",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s0_1.jpg"
    ]
   },
   {
@@ -33,9 +36,13 @@
      "kind": "commons"
     },
     {
-     "q": "tree bark",
+     "q": "mulberry tree",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s1_0.jpg",
+    "s1_1.mp4@1"
    ]
   },
   {
@@ -47,9 +54,13 @@
      "kind": "commons"
     },
     {
-     "q": "wax seal stamp",
+     "q": "chinese seal stamp",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s2_0.jpg",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -64,6 +75,10 @@
      "q": "candle flame dark",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s3_0.jpg",
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -75,9 +90,13 @@
      "kind": "commons"
     },
     {
-     "q": "pearls",
-     "kind": "video"
+     "q": "pearl necklace",
+     "kind": "photo"
     }
+   ],
+   "shots": [
+    "s4_0.jpg",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -88,6 +107,9 @@
      "q": "Marco Polo portrait",
      "kind": "commons"
     }
+   ],
+   "shots": [
+    "s5_0.jpg"
    ]
   },
   {
@@ -95,13 +117,17 @@
    "say": "Later rulers printed too much, and the notes lost their value. Money was never the paper. It was trust.",
    "find": [
     {
-     "q": "Jiaochao",
+     "q": "Yuan dynasty paper money",
      "kind": "commons"
     },
     {
      "q": "hourglass",
      "kind": "video"
     }
+   ],
+   "shots": [
+    "s6_0.jpg",
+    "s6_1.mp4@1"
    ]
   }
  ],

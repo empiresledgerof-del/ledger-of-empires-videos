@@ -1,0 +1,31 @@
+{
+ "id": "011s-kublai-paper-money-b",
+ "orient": "portrait",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "banknote printing plate 1287",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_1",
+   "q": "mulberry tree",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "chinese seal stamp",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "pearl necklace",
+   "kind": "photo"
+  },
+  {
+   "name": "s6_0",
+   "q": "Yuan dynasty paper money",
+   "kind": "commons"
+  }
+ ]
+}
