@@ -1,0 +1,296 @@
+{
+ "id": "005-mississippi-bubble",
+ "orient": "landscape",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "John Law portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_1",
+   "q": "Rue Quincampoix",
+   "kind": "commons"
+  },
+  {
+   "name": "s0_2",
+   "q": "crowd silhouette dark",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "John Law Lauriston",
+   "kind": "commons"
+  },
+  {
+   "name": "s1_1",
+   "q": "Banque Royale billet",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_0",
+   "q": "Edinburgh Slezer",
+   "kind": "commons"
+  },
+  {
+   "name": "s3_1",
+   "q": "goldsmith workshop engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_0",
+   "q": "Old Bailey engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_1",
+   "q": "candle flame dark",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "Chardin card castle",
+   "kind": "commons"
+  },
+  {
+   "name": "s5_1",
+   "q": "Amsterdam Dam square 1700",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_0",
+   "q": "quill writing",
+   "kind": "video"
+  },
+  {
+   "name": "s6_1",
+   "q": "Money and Trade Considered",
+   "kind": "commons"
+  },
+  {
+   "name": "s8_0",
+   "q": "Louis XIV Rigaud",
+   "kind": "commons"
+  },
+  {
+   "name": "s8_1",
+   "q": "Versailles 1700 painting",
+   "kind": "commons"
+  },
+  {
+   "name": "s9_0",
+   "q": "Philippe Orleans regent portrait",
+   "kind": "commons"
+  },
+  {
+   "name": "s10_0",
+   "q": "Banque Royale 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s10_1",
+   "q": "old paper",
+   "kind": "video"
+  },
+  {
+   "name": "s11_0",
+   "q": "Carte de la Louisiane Delisle",
+   "kind": "commons"
+  },
+  {
+   "name": "s11_1",
+   "q": "Mississippi river 1720 map",
+   "kind": "commons"
+  },
+  {
+   "name": "s12_0",
+   "q": "Nouvelle Orleans 1720 plan",
+   "kind": "commons"
+  },
+  {
+   "name": "s12_1",
+   "q": "Mississippi Great Mirror of Folly",
+   "kind": "commons"
+  },
+  {
+   "name": "s12_2",
+   "q": "swamp river mist",
+   "kind": "video"
+  },
+  {
+   "name": "s13_0",
+   "q": "hourglass",
+   "kind": "video"
+  },
+  {
+   "name": "s15_0",
+   "q": "Compagnie des Indes action",
+   "kind": "commons"
+  },
+  {
+   "name": "s15_1",
+   "q": "Banque Royale billet",
+   "kind": "commons"
+  },
+  {
+   "name": "s16_0",
+   "q": "coins falling slow motion",
+   "kind": "video"
+  },
+  {
+   "name": "s17_0",
+   "q": "Rue Quincampoix 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s17_1",
+   "q": "Humblot Quincampoix",
+   "kind": "commons"
+  },
+  {
+   "name": "s17_2",
+   "q": "Tafereel der dwaasheid",
+   "kind": "commons"
+  },
+  {
+   "name": "s18_0",
+   "q": "printing old paper",
+   "kind": "video"
+  },
+  {
+   "name": "s18_1",
+   "q": "Banque Royale 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s19_0",
+   "q": "John Law Rigaud",
+   "kind": "commons"
+  },
+  {
+   "name": "s19_1",
+   "q": "Palais Royal 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s21_0",
+   "q": "gold coins old",
+   "kind": "video"
+  },
+  {
+   "name": "s21_1",
+   "q": "Mississippi bubble caricature",
+   "kind": "commons"
+  },
+  {
+   "name": "s22_0",
+   "q": "Louis XV coin 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s22_1",
+   "q": "candle smoke dark",
+   "kind": "video"
+  },
+  {
+   "name": "s23_0",
+   "q": "Bernard Picart 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s23_1",
+   "q": "paper money old",
+   "kind": "video"
+  },
+  {
+   "name": "s24_0",
+   "q": "Great Mirror of Folly 1720",
+   "kind": "commons"
+  },
+  {
+   "name": "s24_1",
+   "q": "storm clouds dark",
+   "kind": "video"
+  },
+  {
+   "name": "s25_0",
+   "q": "Banque Royale rue Vivienne",
+   "kind": "commons"
+  },
+  {
+   "name": "s25_1",
+   "q": "rain window dark",
+   "kind": "video"
+  },
+  {
+   "name": "s26_0",
+   "q": "Venice Canaletto",
+   "kind": "commons"
+  },
+  {
+   "name": "s26_1",
+   "q": "San Moise Venice",
+   "kind": "commons"
+  },
+  {
+   "name": "s27_0",
+   "q": "quill ink old",
+   "kind": "video"
+  },
+  {
+   "name": "s27_1",
+   "q": "Essai sur la nature du commerce",
+   "kind": "commons"
+  },
+  {
+   "name": "s28_0",
+   "q": "Hogarth South Sea scheme",
+   "kind": "commons"
+  },
+  {
+   "name": "s30_0",
+   "q": "old book pages turning",
+   "kind": "video"
+  },
+  {
+   "name": "s31_0",
+   "q": "Banque Royale billet",
+   "kind": "commons"
+  },
+  {
+   "name": "s31_1",
+   "q": "wheat field",
+   "kind": "video"
+  },
+  {
+   "name": "s32_0",
+   "q": "Carte de la Louisiane",
+   "kind": "commons"
+  },
+  {
+   "name": "s32_1",
+   "q": "river sunrise",
+   "kind": "video"
+  },
+  {
+   "name": "s33_0",
+   "q": "Rue Quincampoix",
+   "kind": "commons"
+  },
+  {
+   "name": "s33_1",
+   "q": "door closing old",
+   "kind": "video"
+  },
+  {
+   "name": "s34_0",
+   "q": "Florence Medici",
+   "kind": "commons"
+  },
+  {
+   "name": "s34_1",
+   "q": "candle quill",
+   "kind": "video"
+  }
+ ]
+}

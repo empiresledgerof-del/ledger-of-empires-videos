@@ -1,0 +1,488 @@
+{
+ "id": "005-mississippi-bubble",
+ "format": "long",
+ "series": "The Rise and Fall",
+ "pillar": "bubbles-crashes",
+ "status": "draft",
+ "title": "Mississippi Bubble: The Gambler Who Printed Money",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "scenes": [
+  {
+   "mood": "tension",
+   "say": "Paris, the summer of seventeen twenty. A crowd pushes toward the doors of the Royal Bank. They are all holding paper money, and they all want the same thing: real coins, before it's too late. In the crush, people die. A year earlier, that same paper had made them rich. The man who printed it was a Scottish gambler, once sentenced to death for murder.",
+   "find": [
+    {
+     "q": "John Law portrait",
+     "kind": "commons"
+    },
+    {
+     "q": "Rue Quincampoix",
+     "kind": "commons"
+    },
+    {
+     "q": "crowd silhouette dark",
+     "kind": "video"
+    }
+   ],
+   "hook": "PAPER WEALTH"
+  },
+  {
+   "mood": "mystery",
+   "say": "His name was John Law, and for a few months he was one of the most powerful men in Europe. So how does a convicted killer end up running a country's money? Why did a whole nation trade its gold for paper? And while France was being ruined, who quietly walked away rich?",
+   "find": [
+    {
+     "q": "John Law Lauriston",
+     "kind": "commons"
+    },
+    {
+     "q": "Banque Royale billet",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter One",
+    "title": "The Gambler"
+   },
+   "mood": "mystery"
+  },
+  {
+   "mood": "mystery",
+   "say": "John Law was born in Edinburgh in sixteen seventy-one, the son of a goldsmith. Goldsmiths in those days were also bankers, so he grew up around money. Then he went to London and spent like a young man with a rich father.",
+   "find": [
+    {
+     "q": "Edinburgh Slezer",
+     "kind": "commons"
+    },
+    {
+     "q": "goldsmith workshop engraving",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "In sixteen ninety-four, he killed a man named Edward Wilson in a duel. A court found him guilty of murder and sentenced him to death. Before the sentence could be carried out, he escaped from prison and fled across the sea to Holland.",
+   "find": [
+    {
+     "q": "Old Bailey engraving",
+     "kind": "commons"
+    },
+    {
+     "q": "candle flame dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "For years, he moved between the gaming tables of Amsterdam, Genoa, Venice and Paris. He was very good with numbers, and he made a fortune at cards. But Law wanted more than winnings. He had a big idea about money itself.",
+   "find": [
+    {
+     "q": "Chardin card castle",
+     "kind": "commons"
+    },
+    {
+     "q": "Amsterdam Dam square 1700",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Here it is. A country is poor, he argued, because it doesn't have enough money moving around. Gold and silver are scarce. Paper is not. Give people more money, and they will trade more, build more, and grow richer. In seventeen oh five, he offered this plan to Scotland. Scotland said no. So he waited for a country desperate enough to say yes.",
+   "find": [
+    {
+     "q": "quill writing",
+     "kind": "video"
+    },
+    {
+     "q": "Money and Trade Considered",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Two",
+    "title": "A Bankrupt Kingdom"
+   },
+   "mood": "tension"
+  },
+  {
+   "mood": "lament",
+   "say": "In September seventeen fifteen, Louis the Fourteenth died. He left behind palaces, wars, and a mountain of debt.",
+   "find": [
+    {
+     "q": "Louis XIV Rigaud",
+     "kind": "commons"
+    },
+    {
+     "q": "Versailles 1700 painting",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "France owed more than two billion livres. The new king was a five-year-old boy, so a royal relative, the Duke of Orleans, ruled as regent. And the treasury was close to bankrupt.",
+   "find": [
+    {
+     "q": "Philippe Orleans regent portrait",
+     "kind": "commons"
+    }
+   ],
+   "stat": {
+    "value": 2,
+    "prefix": "",
+    "suffix": " billion livres",
+    "label": "France's debt in 1715",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "mystery",
+   "say": "Law had a solution. In seventeen sixteen, the regent let him open a bank in Paris that could print paper notes. At first, the notes could be swapped for coins, and people trusted them. Law was careful. For now.",
+   "find": [
+    {
+     "q": "Banque Royale 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "old paper",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "A year later came the second part of his plan. In seventeen seventeen, Law took over a trading company with a monopoly on French Louisiana, a huge stretch of land along the Mississippi River. It became known as the Mississippi Company. And here is the clever part. You could buy its shares with France's old government debt. The state's unpopular I O Us turned into shares in a company with a whole continent.",
+   "find": [
+    {
+     "q": "Carte de la Louisiane Delisle",
+     "kind": "commons"
+    },
+    {
+     "q": "Mississippi river 1720 map",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Law sold Louisiana as a land of plenty. Prints showed mountains, mines and rich plantations. The real Louisiana had only a few hundred French settlers. New Orleans was founded in seventeen eighteen, named after the regent. To fill the colony, prisoners from Paris were shipped out too.",
+   "find": [
+    {
+     "q": "Nouvelle Orleans 1720 plan",
+     "kind": "commons"
+    },
+    {
+     "q": "Mississippi Great Mirror of Folly",
+     "kind": "commons"
+    },
+    {
+     "q": "swamp river mist",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "So the company owned a dream. The question was how much people would pay for it.",
+   "find": [
+    {
+     "q": "hourglass",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Three",
+    "title": "Paris Goes Mad"
+   },
+   "mood": "triumph"
+  },
+  {
+   "mood": "triumph",
+   "say": "In seventeen nineteen, Law's company swallowed France's other trading companies. It won the right to mint coins and to collect most of the nation's taxes. To pay for it, he sold new shares. The first shares were called the mothers. Then came the daughters, and then the granddaughters.",
+   "find": [
+    {
+     "q": "Compagnie des Indes action",
+     "kind": "commons"
+    },
+    {
+     "q": "Banque Royale billet",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "And the price went up. And up. At the start of seventeen nineteen, a share cost about five hundred livres. By December, it cost about ten thousand. Twenty times more, in one year.",
+   "find": [
+    {
+     "q": "coins falling slow motion",
+     "kind": "video"
+    }
+   ],
+   "stat": {
+    "value": 10000,
+    "prefix": "",
+    "suffix": " livres",
+    "label": "one share, December 1719 (from about 500)",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "triumph",
+   "say": "The trading happened in a narrow Paris street called the rue Quincampoix. Prints from the time show it packed with buyers and sellers from every class, rich and poor side by side, waving share papers, leaning out of windows.",
+   "find": [
+    {
+     "q": "Rue Quincampoix 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "Humblot Quincampoix",
+     "kind": "commons"
+    },
+    {
+     "q": "Tafereel der dwaasheid",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "But where did all the money for these shares come from? Here is the trap. Law's bank printed it. The bank printed notes, people used them to buy shares, the shares went up, and the company sold even more. In about a year, the paper money in France grew at least tenfold. More and more of it had nothing behind it, no gold, no silver. Only trust.",
+   "find": [
+    {
+     "q": "printing old paper",
+     "kind": "video"
+    },
+    {
+     "q": "Banque Royale 1720",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "In January seventeen twenty, Law was made Controller General of Finances. The gambler who had once fled a death sentence now ran the money of the kingdom of France. He had won. Or so it looked.",
+   "find": [
+    {
+     "q": "John Law Rigaud",
+     "kind": "commons"
+    },
+    {
+     "q": "Palais Royal 1720",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Four",
+    "title": "The Paper Trap"
+   },
+   "mood": "lament"
+  },
+  {
+   "mood": "tension",
+   "say": "A few clever investors began to do the obvious thing. They sold their shares and asked for their profits in gold coin. Prices started to slip. And all that new paper started to push up the price of everything else. In January seventeen twenty, prices in France rose by about twenty-three percent in a single month.",
+   "find": [
+    {
+     "q": "gold coins old",
+     "kind": "video"
+    },
+    {
+     "q": "Mississippi bubble caricature",
+     "kind": "commons"
+    }
+   ],
+   "stat": {
+    "value": 23,
+    "prefix": "",
+    "suffix": "%",
+    "label": "inflation in one month, January 1720",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "tension",
+   "say": "Law fought back the only way he could. He tried to make gold itself the enemy. In early seventeen twenty, it became illegal to keep more than five hundred livres in coins. Big payments had to be made in paper.",
+   "find": [
+    {
+     "q": "Louis XV coin 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "candle smoke dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Then, in March, he promised to buy back any share for nine thousand livres. Think about what that meant. Anyone could hand in a share and get nine thousand livres in fresh paper. So the bank printed even more. The share price looked safe. The money was dying. Imagine holding a note that says one hundred livres, and not knowing what it will buy next week.",
+   "find": [
+    {
+     "q": "Bernard Picart 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "paper money old",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "In May, Law tried to stop the flood. A new order cut the value of the notes and the shares, step by step. Within a week, the order was cancelled. But the damage was done. Everyone now knew the paper could be cut by decree.",
+   "find": [
+    {
+     "q": "Great Mirror of Folly 1720",
+     "kind": "commons"
+    },
+    {
+     "q": "storm clouds dark",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "That summer came the scene at the bank doors. Huge crowds pushed to swap their notes for coins, and people were crushed to death. By December seventeen twenty, a share was worth about one thousand livres, down from ten thousand.",
+   "find": [
+    {
+     "q": "Banque Royale rue Vivienne",
+     "kind": "commons"
+    },
+    {
+     "q": "rain window dark",
+     "kind": "video"
+    }
+   ],
+   "stat": {
+    "value": 1000,
+    "prefix": "",
+    "suffix": " livres",
+    "label": "one share, December 1720",
+    "decimals": 0
+   }
+  },
+  {
+   "mood": "lament",
+   "say": "Law fled France that December. He spent his last years wandering Europe, and died a poor man in Venice in seventeen twenty-nine.",
+   "find": [
+    {
+     "q": "Venice Canaletto",
+     "kind": "commons"
+    },
+    {
+     "q": "San Moise Venice",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "But not everyone lost. An Irish banker in Paris named Richard Cantillon had bought early, and he sold before the fall. He made a fortune. Later, he wrote one of the first real books about how an economy works. And in it, he picked Law's ideas apart.",
+   "find": [
+    {
+     "q": "quill ink old",
+     "kind": "video"
+    },
+    {
+     "q": "Essai sur la nature du commerce",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "France learned its own lesson the hard way. For a long time after seventeen twenty, the French did not trust paper money.",
+   "find": [
+    {
+     "q": "Hogarth South Sea scheme",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "card": {
+    "kicker": "Chapter Five",
+    "title": "What the Paper Teaches"
+   },
+   "mood": "reflective"
+  },
+  {
+   "mood": "reflective",
+   "say": "So what can a scheme from three hundred years ago teach us? This is a history lesson, not financial advice. But three ideas still hold.",
+   "find": [
+    {
+     "q": "old book pages turning",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "First, printing money does not create wealth. Law was right that paper can work as money. Almost every country uses it today. But paper only stands for real things: food, work, ships, houses. When the paper grows much faster than the real things, each note buys less. That is inflation, and it was the slow poison inside Law's system.",
+   "find": [
+    {
+     "q": "Banque Royale billet",
+     "kind": "commons"
+    },
+    {
+     "q": "wheat field",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Second, a price is not the same as a value. A Mississippi share was worth whatever the company could really earn from a swampy colony with a few hundred settlers. The rest was a story. A story can lift a price for a while. Only real earnings can hold it up. When you look at anything you might buy, ask a boring question. What does it actually produce? And would I still want it if nobody could sell it to me tomorrow?",
+   "find": [
+    {
+     "q": "Carte de la Louisiane",
+     "kind": "commons"
+    },
+    {
+     "q": "river sunrise",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "Third, watch the exit. In the end, Law had to stop people from leaving. He banned gold, fixed prices, and changed the rules overnight. When someone makes it hard to take your money out, that is the moment to ask the hardest questions. A door that is wide open on the way in is not always open on the way out. Cantillon left early. Most of Paris did not.",
+   "find": [
+    {
+     "q": "Rue Quincampoix",
+     "kind": "commons"
+    },
+    {
+     "q": "door closing old",
+     "kind": "video"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Next on this channel, the richest bank in Europe, run by the Medici of Florence, and the quiet mistakes that brought it down. Subscribe so you don't miss it. And tell me in the comments: would you have sold your shares in seventeen nineteen, or held on for more?",
+   "find": [
+    {
+     "q": "Florence Medici",
+     "kind": "commons"
+    },
+    {
+     "q": "candle quill",
+     "kind": "video"
+    }
+   ]
+  }
+ ]
+}
