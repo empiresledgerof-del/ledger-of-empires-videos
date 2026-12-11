@@ -3,7 +3,7 @@
  "format": "long",
  "series": "The Rise and Fall",
  "pillar": "bubbles-crashes",
- "status": "draft",
+ "status": "rendered",
  "title": "Mississippi Bubble: The Gambler Who Printed Money",
  "voice": "am_michael",
  "speed": 0.95,
@@ -27,9 +27,10 @@
    ],
    "hook": "PAPER WEALTH",
    "shots": [
-    "s0_0.jpg",
-    "s0_1.jpg",
-    "s0_2.mp4@1"
+    "s0_0.jpg#pan=in",
+    "s17_0.jpg#pan=left",
+    "s21_1.jpg#pan=in",
+    "s15_1.jpg#pan=right"
    ]
   },
   {
@@ -46,8 +47,9 @@
     }
    ],
    "shots": [
-    "s1_0.png",
-    "s1_1.jpg"
+    "s19_0.jpg#pan=in",
+    "s10_0.jpg#pan=left",
+    "s16_0.jpg#pan=in"
    ]
   },
   {
@@ -71,13 +73,13 @@
     }
    ],
    "shots": [
-    "s3_0.jpg",
-    "s3_1.jpg"
+    "s3_0.jpg#pan=left",
+    "s1_0.png#pan=up"
    ]
   },
   {
    "mood": "tension",
-   "say": "In sixteen ninety-four, he killed a man named Edward Wilson in a duel. A court found him guilty of murder and sentenced him to death. Before the sentence could be carried out, he escaped from prison and fled across the sea to Holland.",
+   "say": "In sixteen ninety-four, he killed a man named Edward Wilson in a duel. A court found him guilty of murder and sentenced him to death. His sentence was later reduced, but the dead man's brother fought to keep him in prison. He escaped and fled across the sea to Holland.",
    "find": [
     {
      "q": "Old Bailey engraving",
@@ -89,7 +91,7 @@
     }
    ],
    "shots": [
-    "s4_0.jpg",
+    "s4_0.jpg#pan=in",
     "s4_1.mp4@1"
    ]
   },
@@ -107,7 +109,8 @@
     }
    ],
    "shots": [
-    "s5_1.jpg"
+    "s5_1.jpg#pan=right",
+    "s0_0.jpg#pan=out"
    ]
   },
   {
@@ -125,7 +128,8 @@
    ],
    "shots": [
     "s6_0.mp4@1",
-    "s6_1.jpg"
+    "s6_1.mp4@6",
+    "s10_0.jpg#pan=in"
    ]
   },
   {
@@ -149,8 +153,8 @@
     }
    ],
    "shots": [
-    "s8_0.jpg",
-    "s8_1.jpg"
+    "s8_0.jpg#pan=in",
+    "s24_1.mp4@1"
    ]
   },
   {
@@ -165,12 +169,13 @@
    "stat": {
     "value": 2,
     "prefix": "",
-    "suffix": " billion livres",
+    "suffix": "+ billion livres",
     "label": "France's debt in 1715",
     "decimals": 0
    },
    "shots": [
-    "s9_0.jpg"
+    "s9_0.jpg#pan=in",
+    "s8_0.jpg#pan=out"
    ]
   },
   {
@@ -187,13 +192,13 @@
     }
    ],
    "shots": [
-    "s10_0.jpg",
-    "s10_1.mp4@1"
+    "s10_0.jpg#pan=right",
+    "s18_1.jpg#pan=in"
    ]
   },
   {
    "mood": "triumph",
-   "say": "A year later came the second part of his plan. In seventeen seventeen, Law took over a trading company with a monopoly on French Louisiana, a huge stretch of land along the Mississippi River. It became known as the Mississippi Company. And here is the clever part. You could buy its shares with France's old government debt. The state's unpopular I O Us turned into shares in a company with a whole continent.",
+   "say": "A year later came the second part of his plan. In seventeen seventeen, Law set up a trading company with a monopoly on French Louisiana, a huge stretch of land along the Mississippi River. It became known as the Mississippi Company. And here is the clever part. You could buy its shares with France's old government debt. The state's unpopular I O Us turned into shares in a company with a vast colony.",
    "find": [
     {
      "q": "Carte de la Louisiane Delisle",
@@ -205,8 +210,10 @@
     }
    ],
    "shots": [
-    "s11_0.jpg",
-    "s11_1.jpg"
+    "s11_0.jpg#pan=in",
+    "s15_0.jpg#pan=left",
+    "s32_0.jpg#pan=right",
+    "s11_1.jpg#pan=in"
    ]
   },
   {
@@ -227,8 +234,8 @@
     }
    ],
    "shots": [
-    "s12_0.jpg",
-    "s12_1.jpg",
+    "s12_1.jpg#pan=in",
+    "s12_0.jpg#pan=left",
     "s12_2.mp4@1"
    ]
   },
@@ -266,8 +273,9 @@
     }
    ],
    "shots": [
-    "s15_0.jpg",
-    "s15_1.jpg"
+    "s15_0.jpg#pan=in",
+    "s15_1.jpg#pan=left",
+    "s31_0.jpg#pan=right"
    ]
   },
   {
@@ -287,7 +295,8 @@
     "decimals": 0
    },
    "shots": [
-    "s16_0.mp4@1"
+    "s16_0.jpg#pan=in",
+    "s17_1.jpg#pan=left"
    ]
   },
   {
@@ -308,9 +317,10 @@
     }
    ],
    "shots": [
-    "s17_0.jpg",
-    "s17_1.jpg",
-    "s17_2.jpg"
+    "s17_0.jpg#pan=in",
+    "s17_1.jpg#pan=right",
+    "s17_2.jpg#pan=in",
+    "s21_1.jpg#pan=left"
    ]
   },
   {
@@ -327,13 +337,15 @@
     }
    ],
    "shots": [
-    "s18_0.mp4@1",
-    "s18_1.jpg"
+    "s18_0.jpg#pan=in",
+    "s31_0.jpg#pan=left",
+    "s23_1.mp4@1",
+    "s10_0.jpg#pan=in"
    ]
   },
   {
    "mood": "triumph",
-   "say": "In January seventeen twenty, Law was made Controller General of Finances. The gambler who had once fled a death sentence now ran the money of the kingdom of France. He had won. Or so it looked.",
+   "say": "In January seventeen twenty, Law was made Controller General of Finances. The gambler once sentenced to death now ran the money of the kingdom of France. He had won. Or so it looked.",
    "find": [
     {
      "q": "John Law Belle",
@@ -345,8 +357,8 @@
     }
    ],
    "shots": [
-    "s19_0.jpg",
-    "s19_1.jpg"
+    "s19_0.jpg#pan=in",
+    "s0_0.jpg#pan=out"
    ]
   },
   {
@@ -377,8 +389,9 @@
     "decimals": 0
    },
    "shots": [
-    "s21_0.mp4@1",
-    "s21_1.jpg"
+    "s21_1.jpg#pan=in",
+    "s16_0.jpg#pan=out",
+    "s22_0.jpg#pan=in"
    ]
   },
   {
@@ -395,7 +408,7 @@
     }
    ],
    "shots": [
-    "s22_0.jpg",
+    "s22_0.jpg#pan=out",
     "s22_1.mp4@1"
    ]
   },
@@ -413,8 +426,9 @@
     }
    ],
    "shots": [
-    "s23_0.jpg",
-    "s23_1.mp4@1"
+    "s23_0.jpg#pan=in",
+    "s15_1.jpg#pan=right",
+    "s23_1.mp4@2"
    ]
   },
   {
@@ -431,7 +445,7 @@
     }
    ],
    "shots": [
-    "s24_0.jpg",
+    "s24_0.jpg#pan=in",
     "s24_1.mp4@1"
    ]
   },
@@ -456,7 +470,9 @@
     "decimals": 0
    },
    "shots": [
-    "s25_1.mp4@1"
+    "s25_1.mp4@1",
+    "s17_0.jpg#pan=out",
+    "s31_0.jpg#pan=in"
    ]
   },
   {
@@ -473,8 +489,8 @@
     }
    ],
    "shots": [
-    "s26_0.jpg",
-    "s26_1.jpg"
+    "s26_0.jpg#pan=left",
+    "s26_1.jpg#pan=up"
    ]
   },
   {
@@ -491,8 +507,8 @@
     }
    ],
    "shots": [
-    "s27_0.mp4@1",
-    "s27_1.jpg"
+    "s27_1.mp4@1",
+    "s27_0.mp4@1"
    ]
   },
   {
@@ -505,7 +521,8 @@
     }
    ],
    "shots": [
-    "s28_0.jpg"
+    "s28_0.jpg#pan=in",
+    "s28_0.jpg#pan=right"
    ]
   },
   {
@@ -542,8 +559,9 @@
     }
    ],
    "shots": [
-    "s31_0.jpg",
-    "s31_1.mp4@1"
+    "s31_0.jpg#pan=in",
+    "s31_1.mp4@1",
+    "s18_0.jpg#pan=left"
    ]
   },
   {
@@ -560,7 +578,8 @@
     }
    ],
    "shots": [
-    "s32_0.jpg",
+    "s32_0.jpg#pan=in",
+    "s12_2.mp4@4",
     "s32_1.mp4@1"
    ]
   },
@@ -578,8 +597,9 @@
     }
    ],
    "shots": [
-    "s33_0.jpg",
-    "s33_1.mp4@1"
+    "s33_0.jpg#pan=up",
+    "s33_1.mp4@1",
+    "s17_1.jpg#pan=in"
    ]
   },
   {
@@ -596,9 +616,120 @@
     }
    ],
    "shots": [
-    "s34_0.jpg",
+    "s34_0.jpg#pan=up",
     "s34_1.mp4@1"
    ]
   }
+ ],
+ "thumbs": [
+  {
+   "image": "s0_0.jpg",
+   "lines": [
+    "PAPER",
+    "WEALTH"
+   ],
+   "accent": 0,
+   "side": "right",
+   "focus": "left"
+  },
+  {
+   "image": "s15_1.jpg",
+   "lines": [
+    "ONLY",
+    "PAPER"
+   ],
+   "accent": 1,
+   "side": "left",
+   "focus": "center"
+  },
+  {
+   "image": "s17_0.jpg",
+   "lines": [
+    "PARIS",
+    "WENT MAD"
+   ],
+   "accent": 1,
+   "side": "left",
+   "focus": "center"
+  }
+ ],
+ "thumb_choice": 1,
+ "title_options": [
+  "Mississippi Bubble: The Gambler Who Printed Money",
+  "Mississippi Bubble: How Paper Money Broke Paris",
+  "Mississippi Bubble: A Killer Ran France's Money",
+  "Mississippi Bubble: 500 to 10,000, Then Ruin",
+  "Mississippi Bubble: France Traded Gold for Paper",
+  "Mississippi Bubble: When Paris Went Mad for Paper",
+  "John Law: The Murderer Who Ran France's Money",
+  "Mississippi Bubble: 20x in One Year, Then Ruin",
+  "Mississippi Bubble: The First Paper Money Mania",
+  "Mississippi Bubble: Who Got Out Rich?",
+  "How John Law Printed France Into a Bubble"
+ ],
+ "description_intro": "The Mississippi Bubble: how John Law, a Scottish gambler once sentenced to death for murder, ran France's money and printed Paris into a frenzy. In 1719 one Mississippi Company share went from about 500 livres to about 10,000. By the end of 1720 it was worth about 1,000, the bank was besieged and Law had fled. This is the true story of the paper money system that made and ruined fortunes, the Irish banker who got out rich, and three money lessons it still teaches.",
+ "tags": [
+  "mississippi bubble",
+  "john law",
+  "mississippi company",
+  "paper money history",
+  "history of money",
+  "financial history",
+  "economic history",
+  "stock market bubble",
+  "inflation history",
+  "france 1720",
+  "banque royale",
+  "rise and fall"
+ ],
+ "first_comment": "Would you have sold your Mississippi shares in 1719, or held on for more? 🤔👇 (History lesson, not financial advice.)",
+ "facts_checked": {
+  "Law born 1671 Edinburgh, son of a goldsmith": "Winton 'The Mississippi Bubble' (Edinburgh goldsmith's son, 1671); HNOC 'The rise and fall of John Law' (born Scotland 1671); Wikipedia",
+  "1694 duel, killed Edward Wilson, sentenced to death, escaped to Holland": "008s facts (Wikipedia, Scotsman, 64 Parishes); American Heritage (sentenced to hang, escaped King's Bench, fled to Holland); HNOC",
+  "made a fortune gambling in Amsterdam, Genoa, Venice, Paris": "HNOC (gaming tables of Amsterdam, Genoa, Paris, Venice; amassed substantial fortune); History Today (made a fortune gambling)",
+  "Money and Trade Considered 1705, Scotland rejected": "HNOC (Scottish Parliament rejected it that summer); Commons file of the 1705 book; Wikipedia",
+  "Louis XIV died Sept 1715; heir aged five; Duke of Orleans regent": "HNOC (1 Sept 1715); MDAH (Louis XV was five, Orleans regent)",
+  "debt over 2 billion livres": "HNOC (over 2 billion livres); lafinancepourtous.com (exceeded 2 billion livres); Mises/Velde give ~3.5 billion (consistent with 'more than two')",
+  "treasury close to bankrupt": "History Today ('virtually bankrupt'); lafinancepourtous (about ten years of tax revenue)",
+  "1716 bank allowed to issue notes, redeemable in coin, trusted": "MDAH; Britannica; Winton (redeemable in gold or silver); Wikipedia 'John Law's Bank' (trusted, circulated at par)",
+  "1717 Company of the West, Louisiana monopoly, shares payable in government debt": "Britannica; Gallica BnF 'France in America' (500-livre shares payable only in government notes); MDAH (Aug 1717)",
+  "Louisiana sold as land of plenty, prints with mountains/mines/plantations": "Gallica BnF; Yale Insights (Great Mirror of Folly print touting mines, farms, plantations); Wikipedia Mississippi Company (exaggerated wealth)",
+  "only a few hundred French settlers": "History Today (fewer than 400 in 1715); Wikipedia Mississippi Company (about 700 before 1718)",
+  "New Orleans founded 1718": "History Today; HNOC/Wikipedia",
+  "prisoners from Paris shipped to Louisiana": "Wikipedia Mississippi Company (prisoners released from Sept 1719); American Heritage (regent shipped hundreds of jailbirds)",
+  "1719 absorbed other trading companies, minting and tax collection": "HNOC; Gallica; MDAH (Oct 1719 most taxes); Britannica (tax collection and minting)",
+  "mothers, daughters, granddaughters": "Gallica BnF; Mises (Early Speculative Bubbles: meres, filles, petites filles)",
+  "share about 500 livres start 1719 -> about 10,000 Dec 1719": "MDAH; Mises (about 10,000 late 1719, peak 10,100 Jan 1720); Scotsman. Britannica's 18,000 not used",
+  "rue Quincampoix narrow street, huge crowds of all classes": "Yale Insights; NYPL Humblot print page (mixing across social classes); HNOC",
+  "bank printed notes used to buy shares": "Britannica; MDAH ('willingness to issue more bank notes to fund purchases of shares')",
+  "paper money grew at least tenfold in about a year": "Wikipedia John Law's Bank (39.5m in Dec 1718, tenfold the following year); Mises (about 1 billion by end 1719, 2.1 billion May 1720)",
+  "Controller General January 1720": "MDAH; lafinancepourtous; Wikipedia (5 Jan 1720)",
+  "investors sold for gold coin, prices slipped from January 1720": "MDAH quote; Winton (mid-January price fall)",
+  "inflation 23% in January 1720 (monthly)": "MDAH; Wikipedia Mississippi Company",
+  "illegal to hold more than 500 livres in coin; payments over 100 livres in paper": "Winton; Mises (19 Feb 1720)",
+  "March 1720 guaranteed 9,000 livres per share": "Winton (5 March floor 9,000); Mises (bureau de conversions, 9,000)",
+  "May 1720 order cutting notes and shares in steps, cancelled within a week": "Winton (21 May, scrapped); Mises (21 May, revoked 27 May); MDAH (notes reduced to 50%)",
+  "summer 1720 crowds at the bank, people crushed to death": "lafinancepourtous (17 July 1720, rue Vivienne, about fifteen dead - number not used); Winton (people crushed to death)",
+  "share about 1,000 livres Dec 1720": "MDAH; Winton; Wikipedia Mississippi Company",
+  "Law fled Dec 1720, died poor in Venice 1729": "Winton; HNOC (fled late Dec 1720, died Venice 21 March 1729); 008s sources (died poor)",
+  "Cantillon bought early, sold before the fall, made a fortune": "Britannica (fortune from the Mississippi scheme); History Ireland (bought early, sold at large profit before collapse); Wikipedia",
+  "Cantillon's Essai one of the first books on economics, critiques Law": "Britannica; History Ireland (Schumpeter, Jevons; critiques Law's policies); LOC blog",
+  "lasting French distrust of paper money": "MDAH (no paper money for 80 years - number not used); lafinancepourtous (lasting distrust)",
+  "CUT": "Conti's gold wagons, the word 'millionaire', hunchback desk, rents 16x, disguised as a woman, Londonderry wager, 15 dead (single source each or legend)",
+  "sentence later reduced (commuted, manslaughter); Wilson's brother kept him imprisoned; escaped": "Wikipedia John Law (economist) (commuted to a fine, brother appealed); HNOC (escaped King's Bench prison); review agent (Murphy biography)"
+ },
+ "sources": [
+  "Encyclopaedia Britannica: Mississippi Bubble",
+  "Mississippi History Now (MDAH): John Law and the Mississippi Bubble, 1718-1720",
+  "The Historic New Orleans Collection: The Rise and Fall of John Law",
+  "Winton: The Mississippi Bubble (2019)",
+  "Mises Institute: Early Speculative Bubbles, ch. 6 (after F. Velde)",
+  "Wikipedia: John Law's Bank; Mississippi Company",
+  "BnF Gallica: France in America, John Law's System",
+  "Yale Insights: Holding Up a Mirror to the First Global Stock Bubble",
+  "La finance pour tous: 17 juillet 1720, la bousculade de la rue Vivienne",
+  "History Today: New Orleans, the Mississippi Bubble and the Big Easy",
+  "History Ireland: Richard Cantillon, the father of economics",
+  "Britannica: Richard Cantillon"
  ]
 }
