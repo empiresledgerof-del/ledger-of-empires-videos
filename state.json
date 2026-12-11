@@ -7,13 +7,13 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 2,
  "music_rotation": [],
  "next_music_index": 0,
  "posts_this_month": {
   "month": "2026-12",
-  "count": 9,
-  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run); 004 long (7 Dec 00:30); 009s (9 Dec 02:00); 010s (10 Dec 16:00); 011s (12 Dec 16:00); 012s (13 Dec 02:00)"
+  "count": 10,
+  "note": "Nov ended at 7; 005s (2 Dec), 006s (3 Dec), 007s (5 Dec 02:00) scheduled; 008s (5 Dec 16:00, catch-up for missed Fri run); 004 long (7 Dec 00:30); 009s (9 Dec 02:00); 010s (10 Dec 16:00); 011s (12 Dec 16:00); 012s (13 Dec 02:00); 005 long (13 Dec 20:00)"
  },
  "vidiq_credits_used": {
   "month": "2026-11",
@@ -343,6 +343,29 @@
    "music": [
     "growth-decay-density-time.mp3",
     "lament-of-the-ancients-asher-fulero.mp3",
+    "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
+   ]
+  },
+  {
+   "id": "005-mississippi-bubble",
+   "format": "long",
+   "series": "The Rise and Fall",
+   "pillar": "bubbles-crashes",
+   "voice": "am_michael",
+   "speed": 0.95,
+   "length_s": 539.2,
+   "slot_pkt": "2026-12-13T20:00",
+   "slot": "A",
+   "metricool_post_id": 464614305,
+   "cloudinary": "ledger-of-empires/005-mississippi-bubble",
+   "thumb": "thumb_1 PAPER WEALTH",
+   "status": "scheduled",
+   "note": "next long = 006 Medici Bank (named in outro)",
+   "music": [
+    "growth-decay-density-time.mp3",
+    "lament-of-the-ancients-asher-fulero.mp3",
+    "didos-lament-from-dido-and-aeneas-henry-purcell-golden-cut-reborn.mp3",
+    "warun-wilst-c-schumann-half-cool-moregoodthanbad.mp3",
     "was-will-die-einsame-thrane-half-cool-moregoodthanbad.mp3"
    ]
   }
