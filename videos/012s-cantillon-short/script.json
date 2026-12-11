@@ -1,0 +1,101 @@
+{
+ "id": "012s-cantillon-short",
+ "format": "short",
+ "series": "mini-story",
+ "pillar": "bubbles-crashes",
+ "related_long": "005-mississippi-bubble",
+ "title": "Mississippi Bubble: The Banker Who Got Out Rich",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "hook_style": "contrast-mystery",
+ "scenes": [
+  {
+   "mood": "tension",
+   "hook": "PARIS LOST. HE GOT RICH.",
+   "say": "John Law's bubble ruined Paris. One Irish banker walked away rich.",
+   "find": []
+  },
+  {
+   "mood": "mystery",
+   "say": "His name was Richard Cantillon. He bought Mississippi Company shares early,",
+   "find": []
+  },
+  {
+   "mood": "triumph",
+   "say": "and sold them at far higher prices, before the crash.",
+   "find": []
+  },
+  {
+   "mood": "tension",
+   "say": "Then, in seventeen thirty-four, his London house burned down. Everyone assumed he died inside.",
+   "find": [
+    {
+     "q": "fire flames dark",
+     "kind": "video"
+    },
+    {
+     "q": "London 1730 engraving",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Servants were tried for his murder, and found not guilty.",
+   "find": [
+    {
+     "q": "Old Bailey 18th century",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "But soon after, a stranger turned up in South America, carrying Cantillon's papers.",
+   "find": [
+    {
+     "q": "Suriname map 1718",
+     "kind": "commons"
+    },
+    {
+     "q": "Backhuysen ship",
+     "kind": "commons"
+    }
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "One biographer thinks he faked his own death. Did the man who beat the bubble also beat his own funeral?",
+   "find": [
+    {
+     "q": "candle quill",
+     "kind": "video"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "mississippi bubble",
+  "richard cantillon",
+  "john law",
+  "history of money",
+  "financial history",
+  "economic history",
+  "money history",
+  "unsolved mystery",
+  "paris 1720",
+  "shorts"
+ ],
+ "first_comment": "Did Cantillon die in that fire, or did he vanish on purpose? 🤔👇 (History lesson, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "r_quin.jpg",
+   "lines": [
+    "PARIS LOST.",
+    "HE GOT RICH."
+   ],
+   "accent": 1
+  }
+ ],
+ "thumb_choice": 1
+}

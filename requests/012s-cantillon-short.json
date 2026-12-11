@@ -1,0 +1,36 @@
+{
+ "id": "012s-cantillon-short",
+ "orient": "portrait",
+ "items": [
+  {
+   "name": "s3_0",
+   "q": "fire flames dark",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "London 1730 engraving",
+   "kind": "commons"
+  },
+  {
+   "name": "s4_0",
+   "q": "Old Bailey 18th century",
+   "kind": "commons"
+  },
+  {
+   "name": "s5_0",
+   "q": "Suriname map 1718",
+   "kind": "commons"
+  },
+  {
+   "name": "s5_1",
+   "q": "Backhuysen ship",
+   "kind": "commons"
+  },
+  {
+   "name": "s6_0",
+   "q": "candle quill",
+   "kind": "video"
+  }
+ ]
+}
