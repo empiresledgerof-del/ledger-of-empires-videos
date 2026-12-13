@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-14 - Mon run
+- vidIQ (YouTube real numbers, 16 Nov-13 Dec): new row ByApAkQV-6E = 88 views, 16 s = 51% (010s Atlantic king, mystery hook, live 10 Dec). 011s, 012s and 005 long not in the data yet. Channel total ~3,370 views, 1 subscriber. Metricool has nothing synced after 10 Dec.
+- Hook styles now (one Short each unless noted): contrast 83%, age-habit 70%, question 69%, paradox 58-59% (2), number shock 48-57% (2), quote 53%, mystery 51%, "you won't believe" 39%. Fortune Shorts keep landing at 88-134 views; bubble Shorts 250-650. Pattern (3+ each): bubble pillar > fortune pillar for Shorts.
+- 013s = Mississippi Bubble trailer with a new "ban-shock" hook (France made it illegal to keep more than 500 livres in coin), Slot B Wed 16 Dec 02:00. Bubble pillar + a rule-against-expectation hook.
+- vidIQ balance was 45 before this run vs 65 after the 12 Dec run: 20 credits were used outside the scheduled runs. Resets 19 Dec; this run used 5 (40 left), so only one 5-credit call per remaining run.
+- Render: a stat suffix like " livres" next to 10,000 overflows the 1080-wide Short frame; put the unit in the label. Review agent: PASS; it suggested naming the year in "By December" right after a 1719 stat (applied). When two dates sit close together in a Short, say the year each time.
+
 ## 2026-12-12 - Sat run (week 4 report)
 - Missed runs: the Thu 10 Dec run stopped right after its stock request (011s script + stock were ready) and the Fri 11 Dec run never happened (no commit). Caught up tonight: 011s (Kublai paper money, Sat 16:00, Slot A because Fri slots had passed) and 012s (Cantillon, Sun 02:00, Slot B), then the long video 005.
 - vidIQ (YouTube real numbers, 14 Nov-11 Dec): new rows gSSPv0iz1LE = 282 views, 18 s = 58% (008s John Law paradox, live 5 Dec); --jAESomX4o = 134 views, 18 s = 57% (009s Mansa Musa number shock, live 9 Dec); p-0jijVjP2k = 0 views (004 Mansa Musa long, live 7 Dec). 010s not in the data yet. Channel total ~3,280 views, 1 subscriber.
