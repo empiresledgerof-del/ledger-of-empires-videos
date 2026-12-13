@@ -1,0 +1,117 @@
+{
+ "id": "013s-paris-gold-ban",
+ "format": "short",
+ "series": "trailer",
+ "pillar": "bubbles-crashes",
+ "related_long": "005-mississippi-bubble",
+ "title": "Mississippi Bubble: When Keeping Gold Was Illegal",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "hook_style": "ban-shock",
+ "scenes": [
+  {
+   "mood": "tension",
+   "hook": "KEEPING GOLD? ILLEGAL.",
+   "say": "In seventeen twenty, France made it illegal to keep more than five hundred livres in coins.",
+   "shots": [
+    "r_louisdor.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "mystery",
+   "say": "Why? One man's paper money.",
+   "shots": [
+    "r_note.jpg#pan=right",
+    "r_law.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "John Law's bank printed notes, and Paris used them to buy his Mississippi shares.",
+   "shots": [
+    "r_humblot.jpg#pan=left",
+    "r_humblot.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "triumph",
+   "say": "In one year, a share went from about five hundred livres to about ten thousand.",
+   "stat": {
+    "value": 10000,
+    "prefix": "",
+    "suffix": "",
+    "label": "livres per share, late 1719",
+    "decimals": 0
+   },
+   "shots": [
+    "r_quin.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "Then investors started selling, and asked for real coins.",
+   "shots": [
+    "r_petitlouis.jpg#pan=in",
+    "r_note10.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "tension",
+   "say": "So Law made gold the enemy.",
+   "shots": [
+    "r_burn.mp4@1"
+   ]
+  },
+  {
+   "mood": "lament",
+   "say": "It failed. By December seventeen twenty, a share was worth about one thousand.",
+   "shots": [
+    "r_kermis.jpg#pan=in"
+   ]
+  },
+  {
+   "mood": "reflective",
+   "say": "When someone makes it hard to take your money out, what do you do?",
+   "shots": [
+    "r_door.mp4@1"
+   ]
+  }
+ ],
+ "tags": [
+  "mississippi bubble",
+  "john law",
+  "history of money",
+  "paper money",
+  "financial history",
+  "economic history",
+  "money history",
+  "inflation history",
+  "france 1720",
+  "shorts"
+ ],
+ "first_comment": "If you held Mississippi shares in 1720, would you have sold for paper or tried to hide your gold? 👇 (History lesson, not financial advice.)",
+ "thumbs": [
+  {
+   "image": "r_louisdor.jpg",
+   "lines": [
+    "KEEPING GOLD?",
+    "ILLEGAL."
+   ],
+   "accent": 1
+  }
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "Feb 1720: illegal to hold more than 500 livres in coin; big payments in paper": "Winton 'The Mississippi Bubble' (2019); Mises wiki Mississippi Bubble / Early Speculative Bubbles (19 Feb 1720 decree); 005 facts_checked",
+  "Law's bank printed notes used to buy Mississippi Company shares": "Britannica; MDAH",
+  "share about 500 livres at start of 1719 -> about 10,000 by Dec 1719": "MDAH; Mises (10,000 late 1719)",
+  "investors sold and demanded coin": "MDAH; Winton",
+  "share about 1,000 livres by Dec 1720": "MDAH; Winton; Wikipedia Mississippi Company"
+ },
+ "sources": [
+  "Winton: The Mississippi Bubble (2019) https://www.winton.com/longer-view/the-mississippi-bubble",
+  "Mississippi History Now (MDAH): John Law and the Mississippi Bubble https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+  "Mises Wiki: Mississippi Bubble https://wiki.mises.org/wiki/Mississippi_Bubble",
+  "Encyclopaedia Britannica: Mississippi Bubble"
+ ]
+}
