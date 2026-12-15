@@ -12,71 +12,50 @@
   {
    "mood": "mystery",
    "hook": "THEY SOLD A PARADISE",
-   "say": "In seventeen nineteen, Paris paid a fortune for shares in a paradise.",
-   "find": [
-    {
-     "q": "Port de Missisipi",
-     "kind": "commons"
-    },
-    {
-     "q": "Louisiana 1720 Indians French print",
-     "kind": "commons"
-    }
-   ],
+   "say": "In seventeen nineteen, Paris paid a fortune for a paradise.",
    "shots": [
-    "s0_0.jpg#pan=in"
+    "r_quin.jpg#pan=in"
    ]
   },
   {
    "mood": "triumph",
-   "say": "John Law's Mississippi Company sold Louisiana as a land of plenty. Rumour said it held gold and silver.",
+   "say": "John Law's Mississippi Company sold Louisiana as a land of plenty. Rumour said it held gold.",
    "shots": [
-    "r_law.jpg#pan=in",
-    "r_delisle.jpg#pan=left"
+    "r_law.jpg#pan=in"
    ]
   },
   {
    "mood": "triumph",
-   "say": "Prints showed mines and rich plantations, and the shares soared.",
+   "say": "Prints showed mines and rich plantations. The shares soared.",
    "shots": [
+    "r_delisle.jpg#pan=in",
     "r_humblot.jpg#pan=left"
    ]
   },
   {
    "mood": "tension",
-   "say": "But only a few hundred Europeans lived there.",
+   "say": "But fewer than a thousand Europeans lived there.",
    "shots": [
     "r_rivermist.mp4@1"
    ]
   },
   {
    "mood": "tension",
-   "say": "So the company shipped people out. Prisoners. The homeless. Women from Paris hospitals.",
-   "find": [
-    {
-     "q": "Bicetre 17th century",
-     "kind": "commons"
-    },
-    {
-     "q": "Hopital general Paris engraving",
-     "kind": "commons"
-    }
-   ],
+   "say": "So France shipped out prisoners, the homeless, and women from Paris hospitals.",
    "shots": [
-    "s4_0.jpg#pan=in",
-    "r_noplan.jpg#pan=in"
+    "r_ship.jpg#pan=right"
    ]
   },
   {
    "mood": "lament",
-   "say": "No gold. Swampy land, little food, and many of them died.",
+   "say": "No gold. Swampy land, little food, and many died.",
    "shots": [
     "r_swamp.mp4@1"
    ]
   },
   {
    "mood": "lament",
-   "say": "Paris bought the dream. They paid for it.",
+   "say": "Paris bought the dream. The settlers paid for it.",
    "shots": [
     "r_folly.jpg#pan=in"
    ]
@@ -104,7 +83,7 @@
  "first_comment": "Would you have bought a share in a colony you had never seen, just because Paris was buying? 👇 (History lesson, not financial advice.)",
  "thumbs": [
   {
-   "image": "s0_0.jpg",
+   "image": "r_quin.jpg",
    "lines": [
     "THEY SOLD",
     "A PARADISE"
@@ -118,9 +97,9 @@
   "Company sold Louisiana as a land of plenty / earthly paradise": "BnF Heritage 'France in America' (propaganda texts presenting Louisiana as an earthly paradise); History Today 'New Orleans: The Bubble and the Big Easy' (fertile and plentiful paradise); Wikipedia Mississippi Company (Law exaggerated the wealth of Louisiana)",
   "rumour that Louisiana held gold and silver (told as rumour)": "MDAH ('heard the rumor that this land was rich in silver and gold'; 'lure of gold and silver'); Wikipedia (monopoly on mineral wealth, exaggerated wealth)",
   "prints showed mines and rich plantations": "Yale Insights on Great Mirror of Folly (print touting mines, farms, plantations); BnF Heritage (maps showing fabulous riches, engravings of utter fantasy); 005 facts_checked",
-  "only a few hundred Europeans in Louisiana (c.1715-1718)": "History Today (fewer than 400 in 1715); Wikipedia Mississippi Company (only 700 Europeans in 1718)",
-  "prisoners, homeless and women from Paris hospitals shipped, many against their will": "History Today (homeless persons, petty convicts, prostitutes impressed into transportation); 64 Parishes (criminals forced into exile; women exiled from Parisian hospitals and asylums); Wikipedia Mississippi Company (prisoners set free from Sept 1719, women recruited in hospitals); MDAH French colonial period (shipped against their will); Wikipedia Correction girls",
-  "no gold; swampy land, little food, many died": "History Today (swampy land, famine, 'death and disease' quote 1721); 64 Parishes (high death rates, population fell from ~5,000 in 1721 to under 2,000 by late 1720s - numbers not used); no gold mine was found in French Louisiana (BnF: only lead/silver galena in Illinois)"
+  "no gold; swampy land, little food, many died": "History Today (swampy land, famine, 'death and disease' quote 1721); 64 Parishes (high death rates, population fell from ~5,000 in 1721 to under 2,000 by late 1720s - numbers not used); no gold mine was found in French Louisiana (BnF: only lead/silver galena in Illinois)",
+  "fewer than a thousand Europeans in Louisiana (1718)": "Wikipedia Mississippi Company (only 700 Europeans in 1718); 64 Parishes (about 200-500 in 1713-1717); History Today (fewer than 400 in 1715). Review agent: 'a few hundred' was a stretch for 700",
+  "France (government + Law's company) shipped prisoners, homeless and women from Paris hospitals": "History Today (homeless persons, petty convicts, prostitutes impressed into transportation); 64 Parishes (criminals forced into exile; women exiled from Parisian hospitals and asylums); Wikipedia Mississippi Company (prisoners set free from Sept 1719, women recruited in hospitals); MDAH French colonial period (shipped against their will); Wikipedia Correction girls; review agent: MDAH says the government did the round-ups, so said 'France'"
  },
  "sources": [
   "BnF Heritage, France in America: John Law and the Compagnie d'Occident https://heritage.bnf.fr/france-ameriques/en/john-law-compagnie-occident",
