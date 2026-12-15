@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-16 - Wed run
+- vidIQ balance was 10 (30 credits used outside the runs since 14 Dec). No vidIQ call tonight: keep 5 for the Thu analytics and 5 for Sat analytics before the 19 Dec reset; the Sat research agent must work without vidIQ. Topic check done with WebSearch instead.
+- Metricool (lags 1-2 days): channel views 465 on 12 Dec (011s Kublai live), 65 on 13 Dec, nothing synced after 13 Dec.
+- 014s = first "hoax-reveal" hook (Louisiana sold as a paradise; the people France shipped out found swamp, little food, many died), following the research note that scam/hoax Shorts break out. Bubble pillar, Slot A Thu 17 Dec 16:00.
+- Review agent: FIX x2, both applied. (1) Say "France shipped out", not "the company": the round-ups of vagrants, convicts and women were by the government (MDAH, Correction girls lists). (2) "A few hundred Europeans" was a stretch for 700 in 1718: said "fewer than a thousand". Lesson: when a number is a range across years, match the year the sentence implies.
+- Stock: Commons has no file the robot finds for the 1720 "Indiens du Mexique / Port de Missisipi" print ("Port de Missisipi", "commerce Indiens Missisipi", "Louisiana 1720 Indians French print" all empty). "Hopital Salpetriere" = modern photo, "Bicetre 17th century" = a Gentilly landscape, "Manon Lescaut deportation" = fiction illustration (not used). The 012s Backhuysen ship sketch (stock-012s-cantillon-short s5_1) works for any 'shipped out' line.
+
 ## 2026-12-14 - Mon run
 - vidIQ (YouTube real numbers, 16 Nov-13 Dec): new row ByApAkQV-6E = 88 views, 16 s = 51% (010s Atlantic king, mystery hook, live 10 Dec). 011s, 012s and 005 long not in the data yet. Channel total ~3,370 views, 1 subscriber. Metricool has nothing synced after 10 Dec.
 - Hook styles now (one Short each unless noted): contrast 83%, age-habit 70%, question 69%, paradox 58-59% (2), number shock 48-57% (2), quote 53%, mystery 51%, "you won't believe" 39%. Fortune Shorts keep landing at 88-134 views; bubble Shorts 250-650. Pattern (3+ each): bubble pillar > fortune pillar for Shorts.
