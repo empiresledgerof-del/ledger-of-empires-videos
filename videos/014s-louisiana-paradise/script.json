@@ -1,0 +1,89 @@
+{
+ "id": "014s-louisiana-paradise",
+ "format": "short",
+ "series": "mini-story",
+ "pillar": "bubbles-crashes",
+ "related_long": "005-mississippi-bubble",
+ "title": "Mississippi Bubble: The Paradise That Was a Swamp",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "hook_style": "hoax-reveal",
+ "scenes": [
+  {
+   "mood": "mystery",
+   "hook": "THEY SOLD A PARADISE",
+   "say": "In seventeen nineteen, Paris paid a fortune for shares in a paradise.",
+   "find": [{"q": "Indiens du Mexique Missisipi", "kind": "commons"}],
+   "shots": ["s0_0.jpg#pan=in"]
+  },
+  {
+   "mood": "triumph",
+   "say": "John Law's Mississippi Company sold Louisiana as a land of plenty. Rumour said it held gold and silver.",
+   "shots": ["r_law.jpg#pan=in", "r_delisle.jpg#pan=left"]
+  },
+  {
+   "mood": "triumph",
+   "say": "Prints showed mines and rich plantations, and the shares soared.",
+   "shots": ["r_humblot.jpg#pan=left"]
+  },
+  {
+   "mood": "tension",
+   "say": "But only a few hundred Europeans lived there.",
+   "shots": ["r_rivermist.mp4@1"]
+  },
+  {
+   "mood": "tension",
+   "say": "So the company shipped people out. Prisoners. The homeless. Women from Paris hospitals.",
+   "find": [{"q": "Salpetriere 1700 engraving", "kind": "commons"}],
+   "shots": ["s5_0.jpg#pan=in", "r_noplan.jpg#pan=in"]
+  },
+  {
+   "mood": "lament",
+   "say": "No gold. Swampy land, little food, and many of them died.",
+   "shots": ["r_swamp.mp4@1"]
+  },
+  {
+   "mood": "lament",
+   "say": "Paris bought the dream. They paid for it.",
+   "shots": ["r_folly.jpg#pan=in"]
+  },
+  {
+   "mood": "reflective",
+   "say": "Would you buy a share in a place you had never seen?",
+   "shots": ["r_door.mp4@1"]
+  }
+ ],
+ "tags": [
+  "mississippi bubble",
+  "john law",
+  "louisiana history",
+  "history of money",
+  "financial history",
+  "economic history",
+  "money history",
+  "new orleans history",
+  "france 1720",
+  "shorts"
+ ],
+ "first_comment": "Would you have bought a share in a colony you had never seen, just because Paris was buying? 👇 (History lesson, not financial advice.)",
+ "thumbs": [
+  {"image": "s0_0.jpg", "lines": ["THEY SOLD", "A PARADISE"], "accent": 1}
+ ],
+ "thumb_choice": 1,
+ "facts_checked": {
+  "1719: Mississippi Company shares bought at huge prices in Paris": "MDAH; Mises; 005 facts_checked (about 500 -> about 10,000 livres in 1719)",
+  "Company sold Louisiana as a land of plenty / earthly paradise": "BnF Heritage 'France in America' (propaganda texts presenting Louisiana as an earthly paradise); History Today 'New Orleans: The Bubble and the Big Easy' (fertile and plentiful paradise); Wikipedia Mississippi Company (Law exaggerated the wealth of Louisiana)",
+  "rumour that Louisiana held gold and silver (told as rumour)": "MDAH ('heard the rumor that this land was rich in silver and gold'; 'lure of gold and silver'); Wikipedia (monopoly on mineral wealth, exaggerated wealth)",
+  "prints showed mines and rich plantations": "Yale Insights on Great Mirror of Folly (print touting mines, farms, plantations); BnF Heritage (maps showing fabulous riches, engravings of utter fantasy); 005 facts_checked",
+  "only a few hundred Europeans in Louisiana (c.1715-1718)": "History Today (fewer than 400 in 1715); Wikipedia Mississippi Company (only 700 Europeans in 1718)",
+  "prisoners, homeless and women from Paris hospitals shipped, many against their will": "History Today (homeless persons, petty convicts, prostitutes impressed into transportation); 64 Parishes (criminals forced into exile; women exiled from Parisian hospitals and asylums); Wikipedia Mississippi Company (prisoners set free from Sept 1719, women recruited in hospitals); MDAH French colonial period (shipped against their will); Wikipedia Correction girls",
+  "no gold; swampy land, little food, many died": "History Today (swampy land, famine, 'death and disease' quote 1721); 64 Parishes (high death rates, population fell from ~5,000 in 1721 to under 2,000 by late 1720s - numbers not used); no gold mine was found in French Louisiana (BnF: only lead/silver galena in Illinois)"
+ },
+ "sources": [
+  "BnF Heritage, France in America: John Law and the Compagnie d'Occident https://heritage.bnf.fr/france-ameriques/en/john-law-compagnie-occident",
+  "History Today: New Orleans: The Bubble and the Big Easy https://www.historytoday.com/archive/new-orleans-bubble-and-big-easy",
+  "Mississippi History Now (MDAH): John Law and the Mississippi Bubble https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+  "64 Parishes: French Colonial Louisiana https://64parishes.org/entry/french-colonial-louisiana-adaptation",
+  "Wikipedia: Mississippi Company; Correction girls"
+ ]
+}
