@@ -13,44 +13,80 @@
    "mood": "mystery",
    "hook": "THEY SOLD A PARADISE",
    "say": "In seventeen nineteen, Paris paid a fortune for shares in a paradise.",
-   "find": [{"q": "Indiens du Mexique Missisipi", "kind": "commons"}],
-   "shots": ["s0_0.jpg#pan=in"]
+   "find": [
+    {
+     "q": "commerce Indiens Missisipi",
+     "kind": "commons"
+    },
+    {
+     "q": "Mississippi 1720 engraving Indians",
+     "kind": "commons"
+    }
+   ],
+   "shots": [
+    "s0_0.jpg#pan=in"
+   ]
   },
   {
    "mood": "triumph",
    "say": "John Law's Mississippi Company sold Louisiana as a land of plenty. Rumour said it held gold and silver.",
-   "shots": ["r_law.jpg#pan=in", "r_delisle.jpg#pan=left"]
+   "shots": [
+    "r_law.jpg#pan=in",
+    "r_delisle.jpg#pan=left"
+   ]
   },
   {
    "mood": "triumph",
    "say": "Prints showed mines and rich plantations, and the shares soared.",
-   "shots": ["r_humblot.jpg#pan=left"]
+   "shots": [
+    "r_humblot.jpg#pan=left"
+   ]
   },
   {
    "mood": "tension",
    "say": "But only a few hundred Europeans lived there.",
-   "shots": ["r_rivermist.mp4@1"]
+   "shots": [
+    "r_rivermist.mp4@1"
+   ]
   },
   {
    "mood": "tension",
    "say": "So the company shipped people out. Prisoners. The homeless. Women from Paris hospitals.",
-   "find": [{"q": "Salpetriere 1700 engraving", "kind": "commons"}],
-   "shots": ["s5_0.jpg#pan=in", "r_noplan.jpg#pan=in"]
+   "find": [
+    {
+     "q": "Hopital Salpetriere",
+     "kind": "commons"
+    },
+    {
+     "q": "Manon Lescaut deportation",
+     "kind": "commons"
+    }
+   ],
+   "shots": [
+    "s4_0.jpg#pan=in",
+    "r_noplan.jpg#pan=in"
+   ]
   },
   {
    "mood": "lament",
    "say": "No gold. Swampy land, little food, and many of them died.",
-   "shots": ["r_swamp.mp4@1"]
+   "shots": [
+    "r_swamp.mp4@1"
+   ]
   },
   {
    "mood": "lament",
    "say": "Paris bought the dream. They paid for it.",
-   "shots": ["r_folly.jpg#pan=in"]
+   "shots": [
+    "r_folly.jpg#pan=in"
+   ]
   },
   {
    "mood": "reflective",
    "say": "Would you buy a share in a place you had never seen?",
-   "shots": ["r_door.mp4@1"]
+   "shots": [
+    "r_door.mp4@1"
+   ]
   }
  ],
  "tags": [
@@ -67,7 +103,14 @@
  ],
  "first_comment": "Would you have bought a share in a colony you had never seen, just because Paris was buying? 👇 (History lesson, not financial advice.)",
  "thumbs": [
-  {"image": "s0_0.jpg", "lines": ["THEY SOLD", "A PARADISE"], "accent": 1}
+  {
+   "image": "s0_0.jpg",
+   "lines": [
+    "THEY SOLD",
+    "A PARADISE"
+   ],
+   "accent": 1
+  }
  ],
  "thumb_choice": 1,
  "facts_checked": {
